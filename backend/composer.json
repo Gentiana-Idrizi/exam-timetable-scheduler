@@ -1,0 +1,36 @@
+{
+    "name": "fiek/exam-timetable-backend",
+    "description": "REST API for conflict-free exam timetabling with graph colouring (DSatur and Greedy)",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "~8.3.0 || ~8.4.0",
+        "ext-json": "*",
+        "ext-pdo": "*",
+        "laminas/laminas-mvc": "^3.7"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "suggest": {
+        "ext-pdo_pgsql": "PostgreSQL connection"
+    },
+    "autoload": {
+        "psr-4": {
+            "Scheduling\\": "module/Scheduling/src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SchedulingTest\\": "test/SchedulingTest/"
+        }
+    },
+    "scripts": {
+        "serve": "php -S localhost:8080 -t public",
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true,
+        "process-timeout": 0
+    }
+}

@@ -1,0 +1,2658 @@
+student_id;course_code;course_name;program;year
+220719160774;IKS-305;Antenat dhe propagimi;IKS;3
+220719160774;IKS-301;Inxhinieria softuerike;IKS;3
+220719160774;IKS-304;Sistemet e kontrollit;IKS;3
+220719160774;IKS-302;Siguria e informacionit;IKS;3
+200719109484;IKS-205;Teoria e sistemeve;IKS;2
+200719109484;IKS-202;Qarqet elektrike;IKS;2
+200719109484;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719109484;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719109484;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719108751;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719108751;IKS-205;Teoria e sistemeve;IKS;2
+250719108751;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719108751;TEL-201;Sinjalet dhe sistemet;TEL;2
+190719131421;PER-102;Matematika 2;PER;1
+190719131421;PER-105;Bazat e elektroteknikës;PER;1
+190719131421;PER-101;Matematika 1;PER;1
+190719131421;PER-103;Fizika 1;PER;1
+190719131421;PER-104;Fizika 2;PER;1
+190719131421;PER-106;Programimi në C++;PER;1
+210719176736;PER-103;Fizika 1;PER;1
+210719176736;PER-104;Fizika 2;PER;1
+210719176736;PER-101;Matematika 1;PER;1
+240719132034;TEL-302;Sistemet e shpërndara;TEL;3
+240719132034;TEL-303;Robotika;TEL;3
+240719132034;TEL-305;Sistemet e energjisë;TEL;3
+240719132034;TEL-304;Komunikimet pa tel;TEL;3
+240719132034;TEL-301;Inteligjenca artificiale;TEL;3
+240719164858;TEL-305;Sistemet e energjisë;TEL;3
+240719164858;TEL-301;Inteligjenca artificiale;TEL;3
+240719164858;TEL-303;Robotika;TEL;3
+240719164858;TEL-304;Komunikimet pa tel;TEL;3
+240719164858;TEL-302;Sistemet e shpërndara;TEL;3
+240719196288;PER-105;Bazat e elektroteknikës;PER;1
+240719196288;PER-103;Fizika 1;PER;1
+240719196288;PER-106;Programimi në C++;PER;1
+240719106319;EAR-202;Elektronika;EAR;2
+240719106319;EAR-201;Bazat e të dhënave;EAR;2
+240719106319;EAR-205;Makinat elektrike 1;EAR;2
+240719106319;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719106319;EAR-204;Metodat numerike;EAR;2
+210719111664;IKS-301;Inxhinieria softuerike;IKS;3
+210719111664;IKS-302;Siguria e informacionit;IKS;3
+210719111664;IKS-305;Antenat dhe propagimi;IKS;3
+210719111664;IKS-303;Kompajlerët;IKS;3
+210719111664;IKS-304;Sistemet e kontrollit;IKS;3
+210719126215;TEL-203;Matjet elektrike;TEL;2
+210719126215;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719126215;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719126215;TEL-204;Sistemet operative;TEL;2
+210719126215;TEL-205;Elektronika digjitale;TEL;2
+200719126865;PER-102;Matematika 2;PER;1
+200719126865;PER-103;Fizika 1;PER;1
+200719126865;PER-101;Matematika 1;PER;1
+200719126865;PER-106;Programimi në C++;PER;1
+200719126865;PER-105;Bazat e elektroteknikës;PER;1
+210719188321;TEL-302;Sistemet e shpërndara;TEL;3
+210719188321;TEL-304;Komunikimet pa tel;TEL;3
+210719188321;TEL-305;Sistemet e energjisë;TEL;3
+250719119286;PER-105;Bazat e elektroteknikës;PER;1
+250719119286;PER-103;Fizika 1;PER;1
+250719119286;PER-106;Programimi në C++;PER;1
+200719155929;PER-104;Fizika 2;PER;1
+200719155929;PER-103;Fizika 1;PER;1
+200719155929;PER-101;Matematika 1;PER;1
+200719155929;PER-106;Programimi në C++;PER;1
+200719155929;PER-102;Matematika 2;PER;1
+200719155929;PER-105;Bazat e elektroteknikës;PER;1
+240719151046;EAR-205;Makinat elektrike 1;EAR;2
+240719151046;EAR-202;Elektronika;EAR;2
+240719151046;EAR-201;Bazat e të dhënave;EAR;2
+240719151046;EAR-204;Metodat numerike;EAR;2
+200719110656;EAR-201;Bazat e të dhënave;EAR;2
+200719110656;EAR-202;Elektronika;EAR;2
+200719110656;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719110656;EAR-205;Makinat elektrike 1;EAR;2
+200719110656;EAR-204;Metodat numerike;EAR;2
+210719163910;EAR-302;Programimi në ueb;EAR;3
+210719163910;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719163910;EAR-303;Automatika;EAR;3
+230719153623;TEL-302;Sistemet e shpërndara;TEL;3
+230719153623;TEL-303;Robotika;TEL;3
+230719153623;TEL-304;Komunikimet pa tel;TEL;3
+230719153623;TEL-301;Inteligjenca artificiale;TEL;3
+230719153623;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719127158;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719127158;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719127158;IKS-202;Qarqet elektrike;IKS;2
+250719127158;IKS-205;Teoria e sistemeve;IKS;2
+210719189870;PER-101;Matematika 1;PER;1
+210719189870;PER-105;Bazat e elektroteknikës;PER;1
+210719189870;PER-103;Fizika 1;PER;1
+210719189870;PER-106;Programimi në C++;PER;1
+210719189870;PER-102;Matematika 2;PER;1
+210719189870;PER-104;Fizika 2;PER;1
+190719116467;IKS-203;Probabiliteti dhe statistika;IKS;2
+190719116467;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+190719116467;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719161684;TEL-301;Inteligjenca artificiale;TEL;3
+210719161684;TEL-302;Sistemet e shpërndara;TEL;3
+210719161684;TEL-304;Komunikimet pa tel;TEL;3
+210719161684;TEL-303;Robotika;TEL;3
+210719161684;TEL-305;Sistemet e energjisë;TEL;3
+250719192724;EAR-204;Metodat numerike;EAR;2
+250719192724;EAR-202;Elektronika;EAR;2
+250719192724;EAR-201;Bazat e të dhënave;EAR;2
+250719192724;EAR-205;Makinat elektrike 1;EAR;2
+250719192724;EAR-203;Arkitektura e kompjuterëve;EAR;2
+210719180051;EAR-201;Bazat e të dhënave;EAR;2
+210719180051;EAR-202;Elektronika;EAR;2
+210719180051;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719142031;PER-106;Programimi në C++;PER;1
+240719142031;PER-104;Fizika 2;PER;1
+240719142031;PER-102;Matematika 2;PER;1
+240719142031;PER-103;Fizika 1;PER;1
+240719142031;PER-101;Matematika 1;PER;1
+240719142031;PER-105;Bazat e elektroteknikës;PER;1
+240719102851;PER-102;Matematika 2;PER;1
+240719102851;PER-104;Fizika 2;PER;1
+240719102851;PER-106;Programimi në C++;PER;1
+190719106685;EAR-201;Bazat e të dhënave;EAR;2
+190719106685;EAR-202;Elektronika;EAR;2
+190719106685;EAR-205;Makinat elektrike 1;EAR;2
+240719189901;IKS-301;Inxhinieria softuerike;IKS;3
+240719189901;IKS-302;Siguria e informacionit;IKS;3
+240719189901;IKS-304;Sistemet e kontrollit;IKS;3
+240719189901;IKS-305;Antenat dhe propagimi;IKS;3
+230719128349;TEL-301;Inteligjenca artificiale;TEL;3
+230719128349;TEL-304;Komunikimet pa tel;TEL;3
+230719128349;TEL-303;Robotika;TEL;3
+230719128349;TEL-302;Sistemet e shpërndara;TEL;3
+230719128349;TEL-305;Sistemet e energjisë;TEL;3
+250719181790;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719181790;EAR-204;Metodat numerike;EAR;2
+250719181790;EAR-205;Makinat elektrike 1;EAR;2
+250719181790;EAR-202;Elektronika;EAR;2
+250719181790;EAR-201;Bazat e të dhënave;EAR;2
+250719105045;PER-106;Programimi në C++;PER;1
+250719105045;PER-102;Matematika 2;PER;1
+250719105045;PER-105;Bazat e elektroteknikës;PER;1
+250719105045;PER-103;Fizika 1;PER;1
+250719105045;PER-101;Matematika 1;PER;1
+250719105045;PER-104;Fizika 2;PER;1
+240719198957;TEL-302;Sistemet e shpërndara;TEL;3
+240719198957;TEL-303;Robotika;TEL;3
+240719198957;TEL-305;Sistemet e energjisë;TEL;3
+240719198957;TEL-301;Inteligjenca artificiale;TEL;3
+190719195640;TEL-302;Sistemet e shpërndara;TEL;3
+190719195640;TEL-303;Robotika;TEL;3
+190719195640;TEL-304;Komunikimet pa tel;TEL;3
+190719195640;TEL-305;Sistemet e energjisë;TEL;3
+190719195640;TEL-301;Inteligjenca artificiale;TEL;3
+230719173764;EAR-202;Elektronika;EAR;2
+230719173764;EAR-204;Metodat numerike;EAR;2
+230719173764;EAR-201;Bazat e të dhënave;EAR;2
+230719173764;EAR-205;Makinat elektrike 1;EAR;2
+230719173764;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719146993;EAR-205;Makinat elektrike 1;EAR;2
+240719146993;EAR-201;Bazat e të dhënave;EAR;2
+240719146993;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719146993;EAR-202;Elektronika;EAR;2
+240719146993;EAR-204;Metodat numerike;EAR;2
+210719170101;IKS-202;Qarqet elektrike;IKS;2
+210719170101;IKS-205;Teoria e sistemeve;IKS;2
+210719170101;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+210719170101;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719170101;IKS-203;Probabiliteti dhe statistika;IKS;2
+190719116030;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+190719116030;IKS-203;Probabiliteti dhe statistika;IKS;2
+190719116030;IKS-202;Qarqet elektrike;IKS;2
+190719116030;IKS-205;Teoria e sistemeve;IKS;2
+190719116030;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719102567;TEL-302;Sistemet e shpërndara;TEL;3
+230719102567;TEL-301;Inteligjenca artificiale;TEL;3
+230719102567;TEL-304;Komunikimet pa tel;TEL;3
+230719102567;TEL-303;Robotika;TEL;3
+230719102567;TEL-305;Sistemet e energjisë;TEL;3
+240719189917;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719189917;EAR-201;Bazat e të dhënave;EAR;2
+240719189917;EAR-202;Elektronika;EAR;2
+200719106981;TEL-304;Komunikimet pa tel;TEL;3
+200719106981;TEL-302;Sistemet e shpërndara;TEL;3
+200719106981;TEL-301;Inteligjenca artificiale;TEL;3
+200719106981;TEL-204;Sistemet operative;TEL;2
+200719106981;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719178466;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+250719178466;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719178466;IKS-205;Teoria e sistemeve;IKS;2
+250719178466;IKS-202;Qarqet elektrike;IKS;2
+250719178466;PER-102;Matematika 2;PER;1
+250719178466;PER-106;Programimi në C++;PER;1
+210719102668;EAR-204;Metodat numerike;EAR;2
+210719102668;EAR-202;Elektronika;EAR;2
+210719102668;EAR-205;Makinat elektrike 1;EAR;2
+210719102668;IKS-205;Teoria e sistemeve;IKS;2
+220719115587;IKS-305;Antenat dhe propagimi;IKS;3
+220719115587;IKS-304;Sistemet e kontrollit;IKS;3
+220719115587;IKS-301;Inxhinieria softuerike;IKS;3
+220719115587;IKS-302;Siguria e informacionit;IKS;3
+210719160895;PER-106;Programimi në C++;PER;1
+210719160895;PER-105;Bazat e elektroteknikës;PER;1
+210719160895;PER-104;Fizika 2;PER;1
+240719107020;IKS-302;Siguria e informacionit;IKS;3
+240719107020;IKS-301;Inxhinieria softuerike;IKS;3
+240719107020;IKS-305;Antenat dhe propagimi;IKS;3
+240719107020;IKS-303;Kompajlerët;IKS;3
+240719107020;IKS-304;Sistemet e kontrollit;IKS;3
+210719169251;PER-106;Programimi në C++;PER;1
+210719169251;PER-102;Matematika 2;PER;1
+210719169251;PER-103;Fizika 1;PER;1
+210719169251;PER-104;Fizika 2;PER;1
+210719169251;PER-101;Matematika 1;PER;1
+210719169251;PER-105;Bazat e elektroteknikës;PER;1
+240719152683;PER-106;Programimi në C++;PER;1
+240719152683;PER-101;Matematika 1;PER;1
+240719152683;PER-104;Fizika 2;PER;1
+240719152683;PER-105;Bazat e elektroteknikës;PER;1
+240719152683;PER-103;Fizika 1;PER;1
+240719152683;PER-102;Matematika 2;PER;1
+250719152355;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719152355;EAR-304;Mikrokontrollerët;EAR;3
+250719152355;EAR-302;Programimi në ueb;EAR;3
+250719152355;PER-104;Fizika 2;PER;1
+200719131628;EAR-205;Makinat elektrike 1;EAR;2
+200719131628;EAR-201;Bazat e të dhënave;EAR;2
+200719131628;EAR-202;Elektronika;EAR;2
+200719131628;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719131628;EAR-204;Metodat numerike;EAR;2
+200719183140;TEL-303;Robotika;TEL;3
+200719183140;TEL-304;Komunikimet pa tel;TEL;3
+200719183140;TEL-302;Sistemet e shpërndara;TEL;3
+200719183140;TEL-305;Sistemet e energjisë;TEL;3
+200719183140;TEL-301;Inteligjenca artificiale;TEL;3
+240719150503;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719150503;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719150503;TEL-203;Matjet elektrike;TEL;2
+240719150503;TEL-205;Elektronika digjitale;TEL;2
+240719149217;EAR-304;Mikrokontrollerët;EAR;3
+240719149217;EAR-302;Programimi në ueb;EAR;3
+240719149217;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719149217;EAR-301;Rrjetat kompjuterike;EAR;3
+240719149217;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719153918;PER-106;Programimi në C++;PER;1
+230719153918;PER-104;Fizika 2;PER;1
+230719153918;PER-103;Fizika 1;PER;1
+230719153918;PER-105;Bazat e elektroteknikës;PER;1
+220719181731;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719181731;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719181731;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719181731;IKS-202;Qarqet elektrike;IKS;2
+210719117204;PER-102;Matematika 2;PER;1
+210719117204;PER-101;Matematika 1;PER;1
+210719117204;PER-104;Fizika 2;PER;1
+210719117204;PER-106;Programimi në C++;PER;1
+210719125032;TEL-203;Matjet elektrike;TEL;2
+210719125032;TEL-205;Elektronika digjitale;TEL;2
+210719125032;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719125032;TEL-204;Sistemet operative;TEL;2
+210719125032;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719112701;TEL-301;Inteligjenca artificiale;TEL;3
+230719112701;TEL-302;Sistemet e shpërndara;TEL;3
+230719112701;TEL-304;Komunikimet pa tel;TEL;3
+230719112701;TEL-303;Robotika;TEL;3
+230719112701;TEL-305;Sistemet e energjisë;TEL;3
+240719117360;EAR-202;Elektronika;EAR;2
+240719117360;EAR-205;Makinat elektrike 1;EAR;2
+240719117360;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719117360;EAR-204;Metodat numerike;EAR;2
+240719117360;EAR-201;Bazat e të dhënave;EAR;2
+240719117360;PER-104;Fizika 2;PER;1
+240719164974;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+240719164974;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719164974;IKS-202;Qarqet elektrike;IKS;2
+240719164974;IKS-205;Teoria e sistemeve;IKS;2
+240719164974;IKS-203;Probabiliteti dhe statistika;IKS;2
+190719174249;TEL-201;Sinjalet dhe sistemet;TEL;2
+190719174249;TEL-204;Sistemet operative;TEL;2
+190719174249;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719153115;IKS-202;Qarqet elektrike;IKS;2
+230719153115;IKS-203;Probabiliteti dhe statistika;IKS;2
+230719153115;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719153115;IKS-205;Teoria e sistemeve;IKS;2
+250719109115;PER-101;Matematika 1;PER;1
+250719109115;PER-102;Matematika 2;PER;1
+250719109115;PER-103;Fizika 1;PER;1
+190719119286;TEL-205;Elektronika digjitale;TEL;2
+190719119286;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719119286;TEL-203;Matjet elektrike;TEL;2
+190719119286;TEL-204;Sistemet operative;TEL;2
+250719139882;TEL-203;Matjet elektrike;TEL;2
+250719139882;TEL-205;Elektronika digjitale;TEL;2
+250719139882;TEL-204;Sistemet operative;TEL;2
+250719139882;PER-106;Programimi në C++;PER;1
+230719188240;TEL-304;Komunikimet pa tel;TEL;3
+230719188240;TEL-303;Robotika;TEL;3
+230719188240;TEL-302;Sistemet e shpërndara;TEL;3
+230719188240;TEL-203;Matjet elektrike;TEL;2
+250719141522;PER-101;Matematika 1;PER;1
+250719141522;PER-103;Fizika 1;PER;1
+250719141522;PER-104;Fizika 2;PER;1
+250719141522;PER-105;Bazat e elektroteknikës;PER;1
+250719141522;PER-102;Matematika 2;PER;1
+250719141522;PER-106;Programimi në C++;PER;1
+230719133458;TEL-205;Elektronika digjitale;TEL;2
+230719133458;TEL-203;Matjet elektrike;TEL;2
+230719133458;TEL-204;Sistemet operative;TEL;2
+240719196773;TEL-204;Sistemet operative;TEL;2
+240719196773;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719196773;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719196773;TEL-203;Matjet elektrike;TEL;2
+220719144634;IKS-303;Kompajlerët;IKS;3
+220719144634;IKS-304;Sistemet e kontrollit;IKS;3
+220719144634;IKS-301;Inxhinieria softuerike;IKS;3
+220719144634;IKS-305;Antenat dhe propagimi;IKS;3
+220719144634;IKS-302;Siguria e informacionit;IKS;3
+250719193469;PER-103;Fizika 1;PER;1
+250719193469;PER-106;Programimi në C++;PER;1
+250719193469;PER-105;Bazat e elektroteknikës;PER;1
+250719193469;PER-101;Matematika 1;PER;1
+250719193469;PER-104;Fizika 2;PER;1
+250719193469;PER-102;Matematika 2;PER;1
+220719128412;IKS-303;Kompajlerët;IKS;3
+220719128412;IKS-305;Antenat dhe propagimi;IKS;3
+220719128412;IKS-302;Siguria e informacionit;IKS;3
+220719128412;IKS-301;Inxhinieria softuerike;IKS;3
+210719184193;TEL-305;Sistemet e energjisë;TEL;3
+210719184193;TEL-303;Robotika;TEL;3
+210719184193;TEL-301;Inteligjenca artificiale;TEL;3
+220719152626;TEL-203;Matjet elektrike;TEL;2
+220719152626;TEL-205;Elektronika digjitale;TEL;2
+220719152626;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719107634;PER-104;Fizika 2;PER;1
+250719107634;PER-103;Fizika 1;PER;1
+250719107634;PER-106;Programimi në C++;PER;1
+250719107634;PER-102;Matematika 2;PER;1
+250719107634;PER-101;Matematika 1;PER;1
+210719122703;EAR-303;Automatika;EAR;3
+210719122703;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719122703;EAR-302;Programimi në ueb;EAR;3
+210719122703;EAR-304;Mikrokontrollerët;EAR;3
+210719122703;EAR-301;Rrjetat kompjuterike;EAR;3
+240719183770;IKS-202;Qarqet elektrike;IKS;2
+240719183770;IKS-205;Teoria e sistemeve;IKS;2
+240719183770;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719183770;PER-104;Fizika 2;PER;1
+190719165659;TEL-205;Elektronika digjitale;TEL;2
+190719165659;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719165659;TEL-204;Sistemet operative;TEL;2
+190719165659;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719118928;PER-105;Bazat e elektroteknikës;PER;1
+230719118928;PER-104;Fizika 2;PER;1
+230719118928;PER-103;Fizika 1;PER;1
+200719178984;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719178984;TEL-204;Sistemet operative;TEL;2
+200719178984;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719178984;TEL-203;Matjet elektrike;TEL;2
+200719178984;TEL-205;Elektronika digjitale;TEL;2
+200719178984;PER-104;Fizika 2;PER;1
+200719178984;PER-105;Bazat e elektroteknikës;PER;1
+220719167676;IKS-301;Inxhinieria softuerike;IKS;3
+220719167676;IKS-304;Sistemet e kontrollit;IKS;3
+220719167676;IKS-303;Kompajlerët;IKS;3
+220719167676;IKS-305;Antenat dhe propagimi;IKS;3
+220719167676;IKS-302;Siguria e informacionit;IKS;3
+220719167676;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719125190;EAR-304;Mikrokontrollerët;EAR;3
+220719125190;EAR-303;Automatika;EAR;3
+220719125190;EAR-301;Rrjetat kompjuterike;EAR;3
+220719173796;PER-106;Programimi në C++;PER;1
+220719173796;PER-103;Fizika 1;PER;1
+220719173796;PER-105;Bazat e elektroteknikës;PER;1
+220719173796;PER-101;Matematika 1;PER;1
+220719173796;PER-102;Matematika 2;PER;1
+220719176312;TEL-203;Matjet elektrike;TEL;2
+220719176312;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719176312;TEL-201;Sinjalet dhe sistemet;TEL;2
+220719176312;TEL-205;Elektronika digjitale;TEL;2
+220719176312;TEL-204;Sistemet operative;TEL;2
+200719161608;PER-105;Bazat e elektroteknikës;PER;1
+200719161608;PER-106;Programimi në C++;PER;1
+200719161608;PER-102;Matematika 2;PER;1
+200719161608;PER-104;Fizika 2;PER;1
+200719161608;PER-103;Fizika 1;PER;1
+200719161608;PER-101;Matematika 1;PER;1
+240719132864;PER-102;Matematika 2;PER;1
+240719132864;PER-103;Fizika 1;PER;1
+240719132864;PER-106;Programimi në C++;PER;1
+240719132864;PER-105;Bazat e elektroteknikës;PER;1
+200719162195;PER-101;Matematika 1;PER;1
+200719162195;PER-106;Programimi në C++;PER;1
+200719162195;PER-104;Fizika 2;PER;1
+200719162195;PER-102;Matematika 2;PER;1
+200719162195;PER-103;Fizika 1;PER;1
+200719162195;PER-105;Bazat e elektroteknikës;PER;1
+240719125347;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719125347;EAR-301;Rrjetat kompjuterike;EAR;3
+240719125347;EAR-304;Mikrokontrollerët;EAR;3
+240719125347;EAR-303;Automatika;EAR;3
+240719125347;EAR-302;Programimi në ueb;EAR;3
+240719161932;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719161932;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719161932;TEL-204;Sistemet operative;TEL;2
+240719161932;TEL-205;Elektronika digjitale;TEL;2
+240719161932;TEL-203;Matjet elektrike;TEL;2
+240719185943;TEL-302;Sistemet e shpërndara;TEL;3
+240719185943;TEL-301;Inteligjenca artificiale;TEL;3
+240719185943;TEL-304;Komunikimet pa tel;TEL;3
+240719185943;TEL-305;Sistemet e energjisë;TEL;3
+240719185943;TEL-303;Robotika;TEL;3
+190719156260;PER-105;Bazat e elektroteknikës;PER;1
+190719156260;PER-102;Matematika 2;PER;1
+190719156260;PER-101;Matematika 1;PER;1
+190719156260;PER-103;Fizika 1;PER;1
+240719193751;PER-106;Programimi në C++;PER;1
+240719193751;PER-104;Fizika 2;PER;1
+240719193751;PER-105;Bazat e elektroteknikës;PER;1
+240719193751;PER-101;Matematika 1;PER;1
+240719193751;PER-103;Fizika 1;PER;1
+190719152090;IKS-302;Siguria e informacionit;IKS;3
+190719152090;IKS-301;Inxhinieria softuerike;IKS;3
+190719152090;IKS-304;Sistemet e kontrollit;IKS;3
+190719152090;IKS-303;Kompajlerët;IKS;3
+210719114042;TEL-301;Inteligjenca artificiale;TEL;3
+210719114042;TEL-304;Komunikimet pa tel;TEL;3
+210719114042;TEL-302;Sistemet e shpërndara;TEL;3
+230719125900;TEL-203;Matjet elektrike;TEL;2
+230719125900;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719125900;TEL-204;Sistemet operative;TEL;2
+230719125900;TEL-205;Elektronika digjitale;TEL;2
+230719125900;EAR-202;Elektronika;EAR;2
+220719150632;TEL-302;Sistemet e shpërndara;TEL;3
+220719150632;TEL-303;Robotika;TEL;3
+220719150632;TEL-304;Komunikimet pa tel;TEL;3
+220719150632;TEL-305;Sistemet e energjisë;TEL;3
+220719150632;TEL-301;Inteligjenca artificiale;TEL;3
+200719180444;PER-101;Matematika 1;PER;1
+200719180444;PER-105;Bazat e elektroteknikës;PER;1
+200719180444;PER-104;Fizika 2;PER;1
+200719180444;PER-102;Matematika 2;PER;1
+200719180444;PER-103;Fizika 1;PER;1
+190719123442;PER-105;Bazat e elektroteknikës;PER;1
+190719123442;PER-103;Fizika 1;PER;1
+190719123442;PER-101;Matematika 1;PER;1
+190719123442;PER-106;Programimi në C++;PER;1
+250719102321;PER-105;Bazat e elektroteknikës;PER;1
+250719102321;PER-104;Fizika 2;PER;1
+250719102321;PER-103;Fizika 1;PER;1
+250719102321;PER-102;Matematika 2;PER;1
+250719102321;PER-101;Matematika 1;PER;1
+230719142127;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719142127;EAR-205;Makinat elektrike 1;EAR;2
+230719142127;EAR-204;Metodat numerike;EAR;2
+240719146012;TEL-205;Elektronika digjitale;TEL;2
+240719146012;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719146012;TEL-204;Sistemet operative;TEL;2
+240719146012;PER-101;Matematika 1;PER;1
+210719175605;IKS-203;Probabiliteti dhe statistika;IKS;2
+210719175605;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719175605;IKS-205;Teoria e sistemeve;IKS;2
+190719122478;PER-101;Matematika 1;PER;1
+190719122478;PER-102;Matematika 2;PER;1
+190719122478;PER-103;Fizika 1;PER;1
+190719122478;PER-106;Programimi në C++;PER;1
+190719122478;PER-105;Bazat e elektroteknikës;PER;1
+220719108732;PER-106;Programimi në C++;PER;1
+220719108732;PER-104;Fizika 2;PER;1
+220719108732;PER-101;Matematika 1;PER;1
+220719108732;PER-103;Fizika 1;PER;1
+220719108732;PER-102;Matematika 2;PER;1
+220719108732;PER-105;Bazat e elektroteknikës;PER;1
+190719198767;EAR-305;Rrjetat telekomunikuese;EAR;3
+190719198767;EAR-301;Rrjetat kompjuterike;EAR;3
+190719198767;EAR-303;Automatika;EAR;3
+190719198767;EAR-302;Programimi në ueb;EAR;3
+210719177477;PER-104;Fizika 2;PER;1
+210719177477;PER-102;Matematika 2;PER;1
+210719177477;PER-103;Fizika 1;PER;1
+220719116906;IKS-304;Sistemet e kontrollit;IKS;3
+220719116906;IKS-305;Antenat dhe propagimi;IKS;3
+220719116906;IKS-302;Siguria e informacionit;IKS;3
+220719116906;IKS-303;Kompajlerët;IKS;3
+220719116906;IKS-301;Inxhinieria softuerike;IKS;3
+190719143332;IKS-301;Inxhinieria softuerike;IKS;3
+190719143332;IKS-304;Sistemet e kontrollit;IKS;3
+190719143332;IKS-303;Kompajlerët;IKS;3
+190719143332;IKS-305;Antenat dhe propagimi;IKS;3
+250719115863;PER-104;Fizika 2;PER;1
+250719115863;PER-103;Fizika 1;PER;1
+250719115863;PER-101;Matematika 1;PER;1
+230719157858;EAR-304;Mikrokontrollerët;EAR;3
+230719157858;EAR-302;Programimi në ueb;EAR;3
+230719157858;EAR-303;Automatika;EAR;3
+200719104835;IKS-305;Antenat dhe propagimi;IKS;3
+200719104835;IKS-301;Inxhinieria softuerike;IKS;3
+200719104835;IKS-302;Siguria e informacionit;IKS;3
+200719104835;IKS-304;Sistemet e kontrollit;IKS;3
+200719104835;IKS-303;Kompajlerët;IKS;3
+200719190830;TEL-301;Inteligjenca artificiale;TEL;3
+200719190830;TEL-302;Sistemet e shpërndara;TEL;3
+200719190830;TEL-304;Komunikimet pa tel;TEL;3
+200719190830;TEL-303;Robotika;TEL;3
+230719137458;IKS-203;Probabiliteti dhe statistika;IKS;2
+230719137458;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719137458;IKS-202;Qarqet elektrike;IKS;2
+230719137458;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719137458;IKS-205;Teoria e sistemeve;IKS;2
+220719173289;PER-105;Bazat e elektroteknikës;PER;1
+220719173289;PER-102;Matematika 2;PER;1
+220719173289;PER-106;Programimi në C++;PER;1
+220719173289;PER-103;Fizika 1;PER;1
+220719173289;PER-101;Matematika 1;PER;1
+220719173289;PER-104;Fizika 2;PER;1
+200719143741;EAR-205;Makinat elektrike 1;EAR;2
+200719143741;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719143741;EAR-204;Metodat numerike;EAR;2
+200719143741;EAR-202;Elektronika;EAR;2
+250719100044;PER-106;Programimi në C++;PER;1
+250719100044;PER-101;Matematika 1;PER;1
+250719100044;PER-104;Fizika 2;PER;1
+250719100044;PER-102;Matematika 2;PER;1
+200719188145;TEL-203;Matjet elektrike;TEL;2
+200719188145;TEL-205;Elektronika digjitale;TEL;2
+200719188145;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719188145;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719188145;TEL-204;Sistemet operative;TEL;2
+250719175644;PER-101;Matematika 1;PER;1
+250719175644;PER-103;Fizika 1;PER;1
+250719175644;PER-106;Programimi në C++;PER;1
+220719195566;PER-101;Matematika 1;PER;1
+220719195566;PER-103;Fizika 1;PER;1
+220719195566;PER-104;Fizika 2;PER;1
+220719195566;PER-105;Bazat e elektroteknikës;PER;1
+220719195566;PER-106;Programimi në C++;PER;1
+220719195566;PER-102;Matematika 2;PER;1
+210719153294;TEL-204;Sistemet operative;TEL;2
+210719153294;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719153294;TEL-205;Elektronika digjitale;TEL;2
+210719153294;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719153294;TEL-203;Matjet elektrike;TEL;2
+200719192755;PER-102;Matematika 2;PER;1
+200719192755;PER-105;Bazat e elektroteknikës;PER;1
+200719192755;PER-103;Fizika 1;PER;1
+200719192755;PER-104;Fizika 2;PER;1
+200719192755;PER-101;Matematika 1;PER;1
+200719192755;PER-106;Programimi në C++;PER;1
+190719102762;EAR-305;Rrjetat telekomunikuese;EAR;3
+190719102762;EAR-303;Automatika;EAR;3
+190719102762;EAR-301;Rrjetat kompjuterike;EAR;3
+200719138901;PER-104;Fizika 2;PER;1
+200719138901;PER-103;Fizika 1;PER;1
+200719138901;PER-101;Matematika 1;PER;1
+200719138901;PER-106;Programimi në C++;PER;1
+190719167530;EAR-203;Arkitektura e kompjuterëve;EAR;2
+190719167530;EAR-202;Elektronika;EAR;2
+190719167530;EAR-201;Bazat e të dhënave;EAR;2
+190719167530;EAR-204;Metodat numerike;EAR;2
+190719167530;EAR-205;Makinat elektrike 1;EAR;2
+200719123583;TEL-305;Sistemet e energjisë;TEL;3
+200719123583;TEL-304;Komunikimet pa tel;TEL;3
+200719123583;TEL-303;Robotika;TEL;3
+200719123583;TEL-301;Inteligjenca artificiale;TEL;3
+200719123583;TEL-302;Sistemet e shpërndara;TEL;3
+190719124972;TEL-303;Robotika;TEL;3
+190719124972;TEL-301;Inteligjenca artificiale;TEL;3
+190719124972;TEL-304;Komunikimet pa tel;TEL;3
+190719124972;TEL-302;Sistemet e shpërndara;TEL;3
+190719124972;TEL-305;Sistemet e energjisë;TEL;3
+240719119277;PER-103;Fizika 1;PER;1
+240719119277;PER-106;Programimi në C++;PER;1
+240719119277;PER-104;Fizika 2;PER;1
+240719119277;PER-101;Matematika 1;PER;1
+220719168291;IKS-202;Qarqet elektrike;IKS;2
+220719168291;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719168291;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719168291;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719172215;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719172215;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719172215;IKS-205;Teoria e sistemeve;IKS;2
+200719172215;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719172215;IKS-202;Qarqet elektrike;IKS;2
+250719120850;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719120850;EAR-205;Makinat elektrike 1;EAR;2
+250719120850;EAR-204;Metodat numerike;EAR;2
+250719120850;EAR-201;Bazat e të dhënave;EAR;2
+250719120850;EAR-202;Elektronika;EAR;2
+220719192279;IKS-303;Kompajlerët;IKS;3
+220719192279;IKS-301;Inxhinieria softuerike;IKS;3
+220719192279;IKS-305;Antenat dhe propagimi;IKS;3
+220719192279;IKS-304;Sistemet e kontrollit;IKS;3
+220719192279;IKS-302;Siguria e informacionit;IKS;3
+200719122258;EAR-202;Elektronika;EAR;2
+200719122258;EAR-204;Metodat numerike;EAR;2
+200719122258;EAR-201;Bazat e të dhënave;EAR;2
+200719122258;EAR-205;Makinat elektrike 1;EAR;2
+200719122258;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719157772;EAR-302;Programimi në ueb;EAR;3
+200719157772;EAR-303;Automatika;EAR;3
+200719157772;EAR-304;Mikrokontrollerët;EAR;3
+200719157772;EAR-305;Rrjetat telekomunikuese;EAR;3
+200719157772;PER-104;Fizika 2;PER;1
+200719157772;PER-102;Matematika 2;PER;1
+200719157772;TEL-303;Robotika;TEL;3
+210719186461;IKS-303;Kompajlerët;IKS;3
+210719186461;IKS-301;Inxhinieria softuerike;IKS;3
+210719186461;IKS-302;Siguria e informacionit;IKS;3
+210719189349;PER-101;Matematika 1;PER;1
+210719189349;PER-102;Matematika 2;PER;1
+210719189349;PER-103;Fizika 1;PER;1
+210719189349;PER-105;Bazat e elektroteknikës;PER;1
+200719118466;IKS-301;Inxhinieria softuerike;IKS;3
+200719118466;IKS-303;Kompajlerët;IKS;3
+200719118466;IKS-305;Antenat dhe propagimi;IKS;3
+220719106778;IKS-202;Qarqet elektrike;IKS;2
+220719106778;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719106778;IKS-205;Teoria e sistemeve;IKS;2
+230719121292;PER-105;Bazat e elektroteknikës;PER;1
+230719121292;PER-106;Programimi në C++;PER;1
+230719121292;PER-102;Matematika 2;PER;1
+190719130850;IKS-301;Inxhinieria softuerike;IKS;3
+190719130850;IKS-303;Kompajlerët;IKS;3
+190719130850;IKS-305;Antenat dhe propagimi;IKS;3
+190719130850;IKS-304;Sistemet e kontrollit;IKS;3
+190719130850;IKS-302;Siguria e informacionit;IKS;3
+230719118186;PER-103;Fizika 1;PER;1
+230719118186;PER-102;Matematika 2;PER;1
+230719118186;PER-105;Bazat e elektroteknikës;PER;1
+230719118186;PER-104;Fizika 2;PER;1
+230719118186;PER-101;Matematika 1;PER;1
+220719106067;TEL-304;Komunikimet pa tel;TEL;3
+220719106067;TEL-305;Sistemet e energjisë;TEL;3
+220719106067;TEL-303;Robotika;TEL;3
+220719106067;IKS-304;Sistemet e kontrollit;IKS;3
+220719178909;PER-102;Matematika 2;PER;1
+220719178909;PER-105;Bazat e elektroteknikës;PER;1
+220719178909;PER-106;Programimi në C++;PER;1
+220719178909;PER-103;Fizika 1;PER;1
+220719178909;PER-104;Fizika 2;PER;1
+220719178909;PER-101;Matematika 1;PER;1
+230719157421;PER-103;Fizika 1;PER;1
+230719157421;PER-101;Matematika 1;PER;1
+230719157421;PER-102;Matematika 2;PER;1
+230719157421;PER-104;Fizika 2;PER;1
+230719157421;PER-105;Bazat e elektroteknikës;PER;1
+230719157421;PER-106;Programimi në C++;PER;1
+230719145944;TEL-303;Robotika;TEL;3
+230719145944;TEL-301;Inteligjenca artificiale;TEL;3
+230719145944;TEL-302;Sistemet e shpërndara;TEL;3
+250719194944;TEL-203;Matjet elektrike;TEL;2
+250719194944;TEL-205;Elektronika digjitale;TEL;2
+250719194944;TEL-204;Sistemet operative;TEL;2
+250719194944;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719111796;PER-103;Fizika 1;PER;1
+200719111796;PER-105;Bazat e elektroteknikës;PER;1
+200719111796;PER-104;Fizika 2;PER;1
+200719111796;PER-101;Matematika 1;PER;1
+200719111796;PER-102;Matematika 2;PER;1
+200719165019;TEL-303;Robotika;TEL;3
+200719165019;TEL-304;Komunikimet pa tel;TEL;3
+200719165019;TEL-302;Sistemet e shpërndara;TEL;3
+200719165019;TEL-301;Inteligjenca artificiale;TEL;3
+200719165019;TEL-305;Sistemet e energjisë;TEL;3
+200719119782;PER-104;Fizika 2;PER;1
+200719119782;PER-102;Matematika 2;PER;1
+200719119782;PER-106;Programimi në C++;PER;1
+200719119782;PER-105;Bazat e elektroteknikës;PER;1
+200719119782;PER-103;Fizika 1;PER;1
+220719138403;PER-102;Matematika 2;PER;1
+220719138403;PER-101;Matematika 1;PER;1
+220719138403;PER-103;Fizika 1;PER;1
+220719138403;PER-105;Bazat e elektroteknikës;PER;1
+220719138403;PER-106;Programimi në C++;PER;1
+220719138403;PER-104;Fizika 2;PER;1
+220719128217;EAR-205;Makinat elektrike 1;EAR;2
+220719128217;EAR-202;Elektronika;EAR;2
+220719128217;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719151300;PER-106;Programimi në C++;PER;1
+250719151300;PER-103;Fizika 1;PER;1
+250719151300;PER-104;Fizika 2;PER;1
+250719151300;PER-101;Matematika 1;PER;1
+230719154853;EAR-302;Programimi në ueb;EAR;3
+230719154853;EAR-301;Rrjetat kompjuterike;EAR;3
+230719154853;EAR-303;Automatika;EAR;3
+230719154853;EAR-305;Rrjetat telekomunikuese;EAR;3
+230719154853;EAR-304;Mikrokontrollerët;EAR;3
+250719187239;EAR-204;Metodat numerike;EAR;2
+250719187239;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719187239;EAR-205;Makinat elektrike 1;EAR;2
+210719185143;IKS-305;Antenat dhe propagimi;IKS;3
+210719185143;IKS-301;Inxhinieria softuerike;IKS;3
+210719185143;IKS-304;Sistemet e kontrollit;IKS;3
+210719111809;TEL-204;Sistemet operative;TEL;2
+210719111809;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719111809;TEL-203;Matjet elektrike;TEL;2
+210719111809;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719111809;TEL-205;Elektronika digjitale;TEL;2
+210719147444;IKS-202;Qarqet elektrike;IKS;2
+210719147444;IKS-203;Probabiliteti dhe statistika;IKS;2
+210719147444;IKS-205;Teoria e sistemeve;IKS;2
+210719147444;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719160711;PER-104;Fizika 2;PER;1
+230719160711;PER-105;Bazat e elektroteknikës;PER;1
+230719160711;PER-102;Matematika 2;PER;1
+230719160711;PER-103;Fizika 1;PER;1
+210719175347;EAR-204;Metodat numerike;EAR;2
+210719175347;EAR-201;Bazat e të dhënave;EAR;2
+210719175347;EAR-205;Makinat elektrike 1;EAR;2
+210719175347;EAR-203;Arkitektura e kompjuterëve;EAR;2
+210719175347;EAR-202;Elektronika;EAR;2
+220719104302;IKS-202;Qarqet elektrike;IKS;2
+220719104302;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719104302;IKS-205;Teoria e sistemeve;IKS;2
+220719121836;IKS-304;Sistemet e kontrollit;IKS;3
+220719121836;IKS-301;Inxhinieria softuerike;IKS;3
+220719121836;IKS-303;Kompajlerët;IKS;3
+240719168824;TEL-205;Elektronika digjitale;TEL;2
+240719168824;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719168824;TEL-203;Matjet elektrike;TEL;2
+200719147822;PER-101;Matematika 1;PER;1
+200719147822;PER-104;Fizika 2;PER;1
+200719147822;PER-105;Bazat e elektroteknikës;PER;1
+200719147822;PER-106;Programimi në C++;PER;1
+250719149568;EAR-304;Mikrokontrollerët;EAR;3
+250719149568;EAR-303;Automatika;EAR;3
+250719149568;EAR-302;Programimi në ueb;EAR;3
+250719149568;EAR-301;Rrjetat kompjuterike;EAR;3
+250719149568;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719149568;PER-103;Fizika 1;PER;1
+250719149568;PER-101;Matematika 1;PER;1
+200719171187;EAR-202;Elektronika;EAR;2
+200719171187;EAR-204;Metodat numerike;EAR;2
+200719171187;EAR-201;Bazat e të dhënave;EAR;2
+250719193222;PER-105;Bazat e elektroteknikës;PER;1
+250719193222;PER-104;Fizika 2;PER;1
+250719193222;PER-101;Matematika 1;PER;1
+250719193222;PER-102;Matematika 2;PER;1
+250719193222;PER-103;Fizika 1;PER;1
+250719193222;PER-106;Programimi në C++;PER;1
+250719150426;EAR-301;Rrjetat kompjuterike;EAR;3
+250719150426;EAR-304;Mikrokontrollerët;EAR;3
+250719150426;EAR-302;Programimi në ueb;EAR;3
+250719150426;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719150426;EAR-303;Automatika;EAR;3
+240719160879;PER-103;Fizika 1;PER;1
+240719160879;PER-105;Bazat e elektroteknikës;PER;1
+240719160879;PER-102;Matematika 2;PER;1
+240719160879;PER-104;Fizika 2;PER;1
+240719160879;PER-101;Matematika 1;PER;1
+240719160879;PER-106;Programimi në C++;PER;1
+210719176250;EAR-304;Mikrokontrollerët;EAR;3
+210719176250;EAR-303;Automatika;EAR;3
+210719176250;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719176250;EAR-302;Programimi në ueb;EAR;3
+210719176250;EAR-301;Rrjetat kompjuterike;EAR;3
+220719138438;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719138438;EAR-205;Makinat elektrike 1;EAR;2
+220719138438;EAR-202;Elektronika;EAR;2
+220719138438;EAR-204;Metodat numerike;EAR;2
+210719102885;TEL-303;Robotika;TEL;3
+210719102885;TEL-304;Komunikimet pa tel;TEL;3
+210719102885;TEL-301;Inteligjenca artificiale;TEL;3
+210719102885;TEL-302;Sistemet e shpërndara;TEL;3
+240719113824;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719113824;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719113824;IKS-202;Qarqet elektrike;IKS;2
+240719113824;IKS-205;Teoria e sistemeve;IKS;2
+250719141282;IKS-301;Inxhinieria softuerike;IKS;3
+250719141282;IKS-302;Siguria e informacionit;IKS;3
+250719141282;IKS-303;Kompajlerët;IKS;3
+250719141282;IKS-305;Antenat dhe propagimi;IKS;3
+250719141282;IKS-304;Sistemet e kontrollit;IKS;3
+200719164842;TEL-304;Komunikimet pa tel;TEL;3
+200719164842;TEL-305;Sistemet e energjisë;TEL;3
+200719164842;TEL-301;Inteligjenca artificiale;TEL;3
+200719164842;TEL-302;Sistemet e shpërndara;TEL;3
+200719164842;TEL-303;Robotika;TEL;3
+240719177066;PER-102;Matematika 2;PER;1
+240719177066;PER-101;Matematika 1;PER;1
+240719177066;PER-106;Programimi në C++;PER;1
+240719177066;PER-103;Fizika 1;PER;1
+240719177066;PER-105;Bazat e elektroteknikës;PER;1
+240719108355;PER-106;Programimi në C++;PER;1
+240719108355;PER-105;Bazat e elektroteknikës;PER;1
+240719108355;PER-103;Fizika 1;PER;1
+240719191585;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719191585;IKS-205;Teoria e sistemeve;IKS;2
+240719191585;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719183939;PER-101;Matematika 1;PER;1
+220719183939;PER-105;Bazat e elektroteknikës;PER;1
+220719183939;PER-103;Fizika 1;PER;1
+210719106814;EAR-203;Arkitektura e kompjuterëve;EAR;2
+210719106814;EAR-204;Metodat numerike;EAR;2
+210719106814;EAR-205;Makinat elektrike 1;EAR;2
+250719160110;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+250719160110;IKS-205;Teoria e sistemeve;IKS;2
+250719160110;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719160110;IKS-202;Qarqet elektrike;IKS;2
+250719160110;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719193375;PER-101;Matematika 1;PER;1
+250719193375;PER-106;Programimi në C++;PER;1
+250719193375;PER-103;Fizika 1;PER;1
+250719193375;PER-102;Matematika 2;PER;1
+250719126337;EAR-202;Elektronika;EAR;2
+250719126337;EAR-205;Makinat elektrike 1;EAR;2
+250719126337;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719126337;PER-106;Programimi në C++;PER;1
+250719112455;TEL-303;Robotika;TEL;3
+250719112455;TEL-301;Inteligjenca artificiale;TEL;3
+250719112455;TEL-304;Komunikimet pa tel;TEL;3
+250719133403;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719133403;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719133403;TEL-203;Matjet elektrike;TEL;2
+220719140731;TEL-201;Sinjalet dhe sistemet;TEL;2
+220719140731;TEL-204;Sistemet operative;TEL;2
+220719140731;TEL-205;Elektronika digjitale;TEL;2
+200719194925;PER-105;Bazat e elektroteknikës;PER;1
+200719194925;PER-102;Matematika 2;PER;1
+200719194925;PER-106;Programimi në C++;PER;1
+200719194925;PER-104;Fizika 2;PER;1
+200719194925;PER-101;Matematika 1;PER;1
+200719184809;PER-102;Matematika 2;PER;1
+200719184809;PER-103;Fizika 1;PER;1
+200719184809;PER-106;Programimi në C++;PER;1
+200719184809;PER-104;Fizika 2;PER;1
+200719184809;PER-101;Matematika 1;PER;1
+200719184809;PER-105;Bazat e elektroteknikës;PER;1
+190719163507;TEL-304;Komunikimet pa tel;TEL;3
+190719163507;TEL-301;Inteligjenca artificiale;TEL;3
+190719163507;TEL-302;Sistemet e shpërndara;TEL;3
+190719163507;TEL-305;Sistemet e energjisë;TEL;3
+190719163507;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719181912;PER-105;Bazat e elektroteknikës;PER;1
+220719181912;PER-101;Matematika 1;PER;1
+220719181912;PER-103;Fizika 1;PER;1
+220719181912;PER-104;Fizika 2;PER;1
+220719181912;PER-102;Matematika 2;PER;1
+220719181912;PER-106;Programimi në C++;PER;1
+210719134464;TEL-304;Komunikimet pa tel;TEL;3
+210719134464;TEL-303;Robotika;TEL;3
+210719134464;TEL-305;Sistemet e energjisë;TEL;3
+210719134464;TEL-301;Inteligjenca artificiale;TEL;3
+210719134464;TEL-302;Sistemet e shpërndara;TEL;3
+250719142637;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719142637;EAR-205;Makinat elektrike 1;EAR;2
+250719142637;EAR-202;Elektronika;EAR;2
+250719142637;EAR-204;Metodat numerike;EAR;2
+190719142682;PER-106;Programimi në C++;PER;1
+190719142682;PER-103;Fizika 1;PER;1
+190719142682;PER-102;Matematika 2;PER;1
+250719154933;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719154933;EAR-304;Mikrokontrollerët;EAR;3
+250719154933;EAR-303;Automatika;EAR;3
+250719154933;EAR-302;Programimi në ueb;EAR;3
+250719154933;EAR-301;Rrjetat kompjuterike;EAR;3
+220719119085;EAR-303;Automatika;EAR;3
+220719119085;EAR-304;Mikrokontrollerët;EAR;3
+220719119085;EAR-302;Programimi në ueb;EAR;3
+220719119085;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719166384;PER-101;Matematika 1;PER;1
+220719166384;PER-106;Programimi në C++;PER;1
+220719166384;PER-102;Matematika 2;PER;1
+220719166384;PER-103;Fizika 1;PER;1
+220719166384;PER-105;Bazat e elektroteknikës;PER;1
+200719122617;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719122617;IKS-205;Teoria e sistemeve;IKS;2
+200719122617;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719122617;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719122617;IKS-202;Qarqet elektrike;IKS;2
+220719180204;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719180204;EAR-201;Bazat e të dhënave;EAR;2
+220719180204;EAR-205;Makinat elektrike 1;EAR;2
+190719156544;PER-104;Fizika 2;PER;1
+190719156544;PER-102;Matematika 2;PER;1
+190719156544;PER-106;Programimi në C++;PER;1
+240719168110;EAR-202;Elektronika;EAR;2
+240719168110;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719168110;EAR-201;Bazat e të dhënave;EAR;2
+240719168110;PER-102;Matematika 2;PER;1
+220719167091;IKS-202;Qarqet elektrike;IKS;2
+220719167091;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719167091;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719167091;IKS-205;Teoria e sistemeve;IKS;2
+220719167091;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719116579;TEL-203;Matjet elektrike;TEL;2
+210719116579;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719116579;TEL-204;Sistemet operative;TEL;2
+210719116579;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719116579;TEL-205;Elektronika digjitale;TEL;2
+240719144869;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+240719144869;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719144869;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719144869;IKS-205;Teoria e sistemeve;IKS;2
+240719144869;IKS-202;Qarqet elektrike;IKS;2
+230719153278;PER-106;Programimi në C++;PER;1
+230719153278;PER-105;Bazat e elektroteknikës;PER;1
+230719153278;PER-103;Fizika 1;PER;1
+230719153278;PER-104;Fizika 2;PER;1
+230719153278;PER-101;Matematika 1;PER;1
+230719153278;PER-102;Matematika 2;PER;1
+250719183076;PER-105;Bazat e elektroteknikës;PER;1
+250719183076;PER-106;Programimi në C++;PER;1
+250719183076;PER-102;Matematika 2;PER;1
+250719183076;PER-101;Matematika 1;PER;1
+250719183076;PER-104;Fizika 2;PER;1
+250719183076;PER-103;Fizika 1;PER;1
+200719131047;TEL-305;Sistemet e energjisë;TEL;3
+200719131047;TEL-302;Sistemet e shpërndara;TEL;3
+200719131047;TEL-303;Robotika;TEL;3
+200719160721;TEL-301;Inteligjenca artificiale;TEL;3
+200719160721;TEL-304;Komunikimet pa tel;TEL;3
+200719160721;TEL-303;Robotika;TEL;3
+200719160721;TEL-302;Sistemet e shpërndara;TEL;3
+200719160721;TEL-305;Sistemet e energjisë;TEL;3
+200719116704;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719116704;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719116704;IKS-205;Teoria e sistemeve;IKS;2
+200719116704;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719116704;IKS-202;Qarqet elektrike;IKS;2
+210719172998;IKS-205;Teoria e sistemeve;IKS;2
+210719172998;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719172998;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719177318;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719177318;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719177318;TEL-204;Sistemet operative;TEL;2
+250719177318;TEL-205;Elektronika digjitale;TEL;2
+250719177318;TEL-203;Matjet elektrike;TEL;2
+230719104864;IKS-202;Qarqet elektrike;IKS;2
+230719104864;IKS-205;Teoria e sistemeve;IKS;2
+230719104864;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719104864;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719117489;PER-103;Fizika 1;PER;1
+220719117489;PER-105;Bazat e elektroteknikës;PER;1
+220719117489;PER-101;Matematika 1;PER;1
+220719117489;PER-104;Fizika 2;PER;1
+210719102067;TEL-301;Inteligjenca artificiale;TEL;3
+210719102067;TEL-304;Komunikimet pa tel;TEL;3
+210719102067;TEL-302;Sistemet e shpërndara;TEL;3
+210719102067;TEL-303;Robotika;TEL;3
+190719138740;PER-102;Matematika 2;PER;1
+190719138740;PER-101;Matematika 1;PER;1
+190719138740;PER-104;Fizika 2;PER;1
+190719138740;PER-103;Fizika 1;PER;1
+190719138740;PER-105;Bazat e elektroteknikës;PER;1
+190719138740;PER-106;Programimi në C++;PER;1
+230719140227;IKS-304;Sistemet e kontrollit;IKS;3
+230719140227;IKS-301;Inxhinieria softuerike;IKS;3
+230719140227;IKS-303;Kompajlerët;IKS;3
+230719140227;IKS-305;Antenat dhe propagimi;IKS;3
+230719140227;IKS-302;Siguria e informacionit;IKS;3
+230719140227;PER-102;Matematika 2;PER;1
+230719140227;PER-104;Fizika 2;PER;1
+250719108802;EAR-202;Elektronika;EAR;2
+250719108802;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719108802;EAR-201;Bazat e të dhënave;EAR;2
+250719108802;TEL-205;Elektronika digjitale;TEL;2
+220719108144;EAR-301;Rrjetat kompjuterike;EAR;3
+220719108144;EAR-302;Programimi në ueb;EAR;3
+220719108144;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719108144;EAR-303;Automatika;EAR;3
+220719108144;EAR-304;Mikrokontrollerët;EAR;3
+230719171119;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719171119;TEL-204;Sistemet operative;TEL;2
+230719171119;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719171119;TEL-205;Elektronika digjitale;TEL;2
+230719171119;TEL-203;Matjet elektrike;TEL;2
+230719171119;EAR-205;Makinat elektrike 1;EAR;2
+200719198082;PER-103;Fizika 1;PER;1
+200719198082;PER-101;Matematika 1;PER;1
+200719198082;PER-102;Matematika 2;PER;1
+200719198082;PER-104;Fizika 2;PER;1
+200719198082;PER-105;Bazat e elektroteknikës;PER;1
+200719198082;PER-106;Programimi në C++;PER;1
+210719107379;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719107379;EAR-304;Mikrokontrollerët;EAR;3
+210719107379;EAR-301;Rrjetat kompjuterike;EAR;3
+200719173935;TEL-302;Sistemet e shpërndara;TEL;3
+200719173935;TEL-303;Robotika;TEL;3
+200719173935;TEL-304;Komunikimet pa tel;TEL;3
+250719186443;IKS-305;Antenat dhe propagimi;IKS;3
+250719186443;IKS-302;Siguria e informacionit;IKS;3
+250719186443;IKS-303;Kompajlerët;IKS;3
+250719186443;IKS-301;Inxhinieria softuerike;IKS;3
+250719186443;IKS-304;Sistemet e kontrollit;IKS;3
+250719186443;PER-103;Fizika 1;PER;1
+250719186443;PER-102;Matematika 2;PER;1
+250719163174;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719163174;IKS-202;Qarqet elektrike;IKS;2
+250719163174;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719128134;PER-105;Bazat e elektroteknikës;PER;1
+200719128134;PER-104;Fizika 2;PER;1
+200719128134;PER-101;Matematika 1;PER;1
+200719128134;PER-103;Fizika 1;PER;1
+200719128134;PER-106;Programimi në C++;PER;1
+200719128134;PER-102;Matematika 2;PER;1
+210719137992;PER-104;Fizika 2;PER;1
+210719137992;PER-105;Bazat e elektroteknikës;PER;1
+210719137992;PER-103;Fizika 1;PER;1
+210719137992;PER-106;Programimi në C++;PER;1
+210719137992;PER-101;Matematika 1;PER;1
+200719141621;PER-101;Matematika 1;PER;1
+200719141621;PER-103;Fizika 1;PER;1
+200719141621;PER-102;Matematika 2;PER;1
+200719141621;PER-106;Programimi në C++;PER;1
+210719199903;EAR-204;Metodat numerike;EAR;2
+210719199903;EAR-203;Arkitektura e kompjuterëve;EAR;2
+210719199903;EAR-202;Elektronika;EAR;2
+210719199903;EAR-205;Makinat elektrike 1;EAR;2
+210719199903;EAR-201;Bazat e të dhënave;EAR;2
+200719115401;PER-102;Matematika 2;PER;1
+200719115401;PER-105;Bazat e elektroteknikës;PER;1
+200719115401;PER-101;Matematika 1;PER;1
+210719183486;TEL-302;Sistemet e shpërndara;TEL;3
+210719183486;TEL-303;Robotika;TEL;3
+210719183486;TEL-305;Sistemet e energjisë;TEL;3
+210719183486;IKS-305;Antenat dhe propagimi;IKS;3
+210719167920;EAR-301;Rrjetat kompjuterike;EAR;3
+210719167920;EAR-303;Automatika;EAR;3
+210719167920;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719186804;IKS-202;Qarqet elektrike;IKS;2
+220719186804;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719186804;IKS-203;Probabiliteti dhe statistika;IKS;2
+190719175499;PER-106;Programimi në C++;PER;1
+190719175499;PER-103;Fizika 1;PER;1
+190719175499;PER-105;Bazat e elektroteknikës;PER;1
+190719175499;PER-104;Fizika 2;PER;1
+190719175499;PER-102;Matematika 2;PER;1
+190719178824;PER-105;Bazat e elektroteknikës;PER;1
+190719178824;PER-104;Fizika 2;PER;1
+190719178824;PER-102;Matematika 2;PER;1
+190719178824;PER-106;Programimi në C++;PER;1
+190719178824;PER-101;Matematika 1;PER;1
+230719119528;EAR-205;Makinat elektrike 1;EAR;2
+230719119528;EAR-204;Metodat numerike;EAR;2
+230719119528;EAR-201;Bazat e të dhënave;EAR;2
+230719119528;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719144085;PER-106;Programimi në C++;PER;1
+250719144085;PER-103;Fizika 1;PER;1
+250719144085;PER-105;Bazat e elektroteknikës;PER;1
+250719144085;PER-104;Fizika 2;PER;1
+250719144085;PER-101;Matematika 1;PER;1
+210719188594;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719188594;IKS-205;Teoria e sistemeve;IKS;2
+210719188594;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+210719188594;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719164097;PER-102;Matematika 2;PER;1
+240719164097;PER-101;Matematika 1;PER;1
+240719164097;PER-106;Programimi në C++;PER;1
+240719164097;PER-104;Fizika 2;PER;1
+240719164097;PER-103;Fizika 1;PER;1
+240719164097;PER-105;Bazat e elektroteknikës;PER;1
+190719109005;EAR-305;Rrjetat telekomunikuese;EAR;3
+190719109005;EAR-303;Automatika;EAR;3
+190719109005;EAR-301;Rrjetat kompjuterike;EAR;3
+190719109005;EAR-304;Mikrokontrollerët;EAR;3
+190719109005;EAR-302;Programimi në ueb;EAR;3
+190719109005;PER-101;Matematika 1;PER;1
+250719156672;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719156672;TEL-203;Matjet elektrike;TEL;2
+250719156672;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719156672;TEL-204;Sistemet operative;TEL;2
+250719156672;TEL-205;Elektronika digjitale;TEL;2
+190719145924;EAR-205;Makinat elektrike 1;EAR;2
+190719145924;EAR-201;Bazat e të dhënave;EAR;2
+190719145924;EAR-202;Elektronika;EAR;2
+190719145924;EAR-204;Metodat numerike;EAR;2
+230719164969;EAR-302;Programimi në ueb;EAR;3
+230719164969;EAR-305;Rrjetat telekomunikuese;EAR;3
+230719164969;EAR-304;Mikrokontrollerët;EAR;3
+230719164969;EAR-303;Automatika;EAR;3
+250719142106;TEL-305;Sistemet e energjisë;TEL;3
+250719142106;TEL-303;Robotika;TEL;3
+250719142106;TEL-302;Sistemet e shpërndara;TEL;3
+250719142106;PER-106;Programimi në C++;PER;1
+250719142106;PER-104;Fizika 2;PER;1
+200719130149;TEL-301;Inteligjenca artificiale;TEL;3
+200719130149;TEL-305;Sistemet e energjisë;TEL;3
+200719130149;TEL-304;Komunikimet pa tel;TEL;3
+200719130149;TEL-303;Robotika;TEL;3
+200719130149;IKS-301;Inxhinieria softuerike;IKS;3
+240719166736;PER-104;Fizika 2;PER;1
+240719166736;PER-103;Fizika 1;PER;1
+240719166736;PER-105;Bazat e elektroteknikës;PER;1
+240719166736;PER-102;Matematika 2;PER;1
+240719166736;PER-106;Programimi në C++;PER;1
+240719166736;PER-101;Matematika 1;PER;1
+250719191301;PER-105;Bazat e elektroteknikës;PER;1
+250719191301;PER-106;Programimi në C++;PER;1
+250719191301;PER-103;Fizika 1;PER;1
+250719191301;PER-101;Matematika 1;PER;1
+250719191301;PER-102;Matematika 2;PER;1
+250719191301;PER-104;Fizika 2;PER;1
+220719106403;TEL-302;Sistemet e shpërndara;TEL;3
+220719106403;TEL-303;Robotika;TEL;3
+220719106403;TEL-304;Komunikimet pa tel;TEL;3
+220719106403;TEL-305;Sistemet e energjisë;TEL;3
+220719111776;EAR-303;Automatika;EAR;3
+220719111776;EAR-301;Rrjetat kompjuterike;EAR;3
+220719111776;EAR-304;Mikrokontrollerët;EAR;3
+200719139059;PER-105;Bazat e elektroteknikës;PER;1
+200719139059;PER-102;Matematika 2;PER;1
+200719139059;PER-104;Fizika 2;PER;1
+240719143011;IKS-202;Qarqet elektrike;IKS;2
+240719143011;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+240719143011;IKS-205;Teoria e sistemeve;IKS;2
+240719143011;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719143011;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719118723;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719118723;TEL-205;Elektronika digjitale;TEL;2
+240719118723;TEL-203;Matjet elektrike;TEL;2
+240719118723;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719118723;TEL-204;Sistemet operative;TEL;2
+220719154889;TEL-303;Robotika;TEL;3
+220719154889;TEL-302;Sistemet e shpërndara;TEL;3
+220719154889;TEL-304;Komunikimet pa tel;TEL;3
+210719189595;IKS-302;Siguria e informacionit;IKS;3
+210719189595;IKS-305;Antenat dhe propagimi;IKS;3
+210719189595;IKS-304;Sistemet e kontrollit;IKS;3
+220719184203;TEL-303;Robotika;TEL;3
+220719184203;TEL-302;Sistemet e shpërndara;TEL;3
+220719184203;TEL-301;Inteligjenca artificiale;TEL;3
+220719184203;TEL-305;Sistemet e energjisë;TEL;3
+220719184203;TEL-304;Komunikimet pa tel;TEL;3
+200719124945;EAR-201;Bazat e të dhënave;EAR;2
+200719124945;EAR-202;Elektronika;EAR;2
+200719124945;EAR-204;Metodat numerike;EAR;2
+200719124945;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719124945;PER-101;Matematika 1;PER;1
+200719124945;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719111173;IKS-205;Teoria e sistemeve;IKS;2
+220719111173;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719111173;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719141569;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719141569;EAR-303;Automatika;EAR;3
+240719141569;EAR-301;Rrjetat kompjuterike;EAR;3
+240719141569;EAR-302;Programimi në ueb;EAR;3
+220719191809;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719191809;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719191809;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+240719117315;TEL-302;Sistemet e shpërndara;TEL;3
+240719117315;TEL-301;Inteligjenca artificiale;TEL;3
+240719117315;TEL-304;Komunikimet pa tel;TEL;3
+240719117315;TEL-305;Sistemet e energjisë;TEL;3
+240719117315;TEL-303;Robotika;TEL;3
+240719103637;EAR-304;Mikrokontrollerët;EAR;3
+240719103637;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719103637;EAR-303;Automatika;EAR;3
+240719103637;PER-105;Bazat e elektroteknikës;PER;1
+250719133413;TEL-205;Elektronika digjitale;TEL;2
+250719133413;TEL-204;Sistemet operative;TEL;2
+250719133413;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719133413;TEL-203;Matjet elektrike;TEL;2
+250719133413;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719119472;IKS-304;Sistemet e kontrollit;IKS;3
+250719119472;IKS-302;Siguria e informacionit;IKS;3
+250719119472;IKS-303;Kompajlerët;IKS;3
+250719119472;IKS-301;Inxhinieria softuerike;IKS;3
+250719119472;IKS-305;Antenat dhe propagimi;IKS;3
+240719185045;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719185045;TEL-204;Sistemet operative;TEL;2
+240719185045;TEL-205;Elektronika digjitale;TEL;2
+240719185045;TEL-203;Matjet elektrike;TEL;2
+240719185045;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719193822;PER-106;Programimi në C++;PER;1
+200719193822;PER-105;Bazat e elektroteknikës;PER;1
+200719193822;PER-102;Matematika 2;PER;1
+220719143098;IKS-205;Teoria e sistemeve;IKS;2
+220719143098;IKS-202;Qarqet elektrike;IKS;2
+220719143098;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719143098;PER-104;Fizika 2;PER;1
+190719192271;TEL-303;Robotika;TEL;3
+190719192271;TEL-302;Sistemet e shpërndara;TEL;3
+190719192271;TEL-301;Inteligjenca artificiale;TEL;3
+190719192271;TEL-305;Sistemet e energjisë;TEL;3
+190719192271;TEL-304;Komunikimet pa tel;TEL;3
+230719155188;PER-106;Programimi në C++;PER;1
+230719155188;PER-104;Fizika 2;PER;1
+230719155188;PER-102;Matematika 2;PER;1
+200719121104;PER-101;Matematika 1;PER;1
+200719121104;PER-104;Fizika 2;PER;1
+200719121104;PER-106;Programimi në C++;PER;1
+250719165277;IKS-305;Antenat dhe propagimi;IKS;3
+250719165277;IKS-302;Siguria e informacionit;IKS;3
+250719165277;IKS-301;Inxhinieria softuerike;IKS;3
+250719165277;IKS-304;Sistemet e kontrollit;IKS;3
+250719165277;IKS-303;Kompajlerët;IKS;3
+240719155629;PER-103;Fizika 1;PER;1
+240719155629;PER-102;Matematika 2;PER;1
+240719155629;PER-105;Bazat e elektroteknikës;PER;1
+240719155629;PER-101;Matematika 1;PER;1
+240719155629;PER-104;Fizika 2;PER;1
+230719152817;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719152817;TEL-203;Matjet elektrike;TEL;2
+230719152817;TEL-204;Sistemet operative;TEL;2
+230719152817;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719172607;PER-102;Matematika 2;PER;1
+250719172607;PER-105;Bazat e elektroteknikës;PER;1
+250719172607;PER-101;Matematika 1;PER;1
+250719172607;PER-104;Fizika 2;PER;1
+250719172607;PER-106;Programimi në C++;PER;1
+230719188946;EAR-201;Bazat e të dhënave;EAR;2
+230719188946;EAR-204;Metodat numerike;EAR;2
+230719188946;EAR-205;Makinat elektrike 1;EAR;2
+230719188946;EAR-202;Elektronika;EAR;2
+230719188946;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719157771;EAR-304;Mikrokontrollerët;EAR;3
+200719157771;EAR-303;Automatika;EAR;3
+200719157771;EAR-305;Rrjetat telekomunikuese;EAR;3
+200719157771;EAR-301;Rrjetat kompjuterike;EAR;3
+200719100618;EAR-302;Programimi në ueb;EAR;3
+200719100618;EAR-305;Rrjetat telekomunikuese;EAR;3
+200719100618;EAR-303;Automatika;EAR;3
+200719100618;EAR-301;Rrjetat kompjuterike;EAR;3
+200719100618;EAR-304;Mikrokontrollerët;EAR;3
+230719165838;TEL-304;Komunikimet pa tel;TEL;3
+230719165838;TEL-302;Sistemet e shpërndara;TEL;3
+230719165838;TEL-301;Inteligjenca artificiale;TEL;3
+230719165838;TEL-305;Sistemet e energjisë;TEL;3
+230719165838;TEL-303;Robotika;TEL;3
+230719175309;PER-105;Bazat e elektroteknikës;PER;1
+230719175309;PER-103;Fizika 1;PER;1
+230719175309;PER-102;Matematika 2;PER;1
+230719175309;PER-101;Matematika 1;PER;1
+230719175309;PER-104;Fizika 2;PER;1
+220719185258;PER-105;Bazat e elektroteknikës;PER;1
+220719185258;PER-104;Fizika 2;PER;1
+220719185258;PER-103;Fizika 1;PER;1
+220719185258;PER-102;Matematika 2;PER;1
+200719178433;PER-102;Matematika 2;PER;1
+200719178433;PER-101;Matematika 1;PER;1
+200719178433;PER-105;Bazat e elektroteknikës;PER;1
+250719130371;EAR-201;Bazat e të dhënave;EAR;2
+250719130371;EAR-205;Makinat elektrike 1;EAR;2
+250719130371;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719161842;EAR-205;Makinat elektrike 1;EAR;2
+250719161842;EAR-204;Metodat numerike;EAR;2
+250719161842;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719161842;EAR-201;Bazat e të dhënave;EAR;2
+190719128764;IKS-301;Inxhinieria softuerike;IKS;3
+190719128764;IKS-303;Kompajlerët;IKS;3
+190719128764;IKS-304;Sistemet e kontrollit;IKS;3
+190719128764;IKS-302;Siguria e informacionit;IKS;3
+190719128764;IKS-305;Antenat dhe propagimi;IKS;3
+240719104482;EAR-304;Mikrokontrollerët;EAR;3
+240719104482;EAR-301;Rrjetat kompjuterike;EAR;3
+240719104482;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719104482;EAR-302;Programimi në ueb;EAR;3
+240719104482;EAR-303;Automatika;EAR;3
+210719123109;PER-103;Fizika 1;PER;1
+210719123109;PER-105;Bazat e elektroteknikës;PER;1
+210719123109;PER-106;Programimi në C++;PER;1
+250719198927;IKS-302;Siguria e informacionit;IKS;3
+250719198927;IKS-301;Inxhinieria softuerike;IKS;3
+250719198927;IKS-305;Antenat dhe propagimi;IKS;3
+250719198927;IKS-304;Sistemet e kontrollit;IKS;3
+250719198927;IKS-303;Kompajlerët;IKS;3
+240719119144;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719119144;EAR-205;Makinat elektrike 1;EAR;2
+240719119144;EAR-202;Elektronika;EAR;2
+230719129427;TEL-304;Komunikimet pa tel;TEL;3
+230719129427;TEL-303;Robotika;TEL;3
+230719129427;TEL-305;Sistemet e energjisë;TEL;3
+230719131088;TEL-205;Elektronika digjitale;TEL;2
+230719131088;TEL-203;Matjet elektrike;TEL;2
+230719131088;TEL-204;Sistemet operative;TEL;2
+230719131088;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719131088;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719166976;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719166976;EAR-302;Programimi në ueb;EAR;3
+210719166976;EAR-301;Rrjetat kompjuterike;EAR;3
+210719166976;EAR-303;Automatika;EAR;3
+210719166976;EAR-304;Mikrokontrollerët;EAR;3
+240719101061;TEL-302;Sistemet e shpërndara;TEL;3
+240719101061;TEL-303;Robotika;TEL;3
+240719101061;TEL-301;Inteligjenca artificiale;TEL;3
+240719101061;TEL-305;Sistemet e energjisë;TEL;3
+240719101061;TEL-304;Komunikimet pa tel;TEL;3
+210719179307;IKS-302;Siguria e informacionit;IKS;3
+210719179307;IKS-301;Inxhinieria softuerike;IKS;3
+210719179307;IKS-305;Antenat dhe propagimi;IKS;3
+190719106799;PER-105;Bazat e elektroteknikës;PER;1
+190719106799;PER-101;Matematika 1;PER;1
+190719106799;PER-104;Fizika 2;PER;1
+190719106799;PER-102;Matematika 2;PER;1
+190719106799;PER-103;Fizika 1;PER;1
+190719106799;PER-106;Programimi në C++;PER;1
+210719141587;PER-102;Matematika 2;PER;1
+210719141587;PER-105;Bazat e elektroteknikës;PER;1
+210719141587;PER-104;Fizika 2;PER;1
+210719141587;PER-103;Fizika 1;PER;1
+210719141587;PER-101;Matematika 1;PER;1
+220719139519;IKS-303;Kompajlerët;IKS;3
+220719139519;IKS-302;Siguria e informacionit;IKS;3
+220719139519;IKS-305;Antenat dhe propagimi;IKS;3
+220719139519;IKS-304;Sistemet e kontrollit;IKS;3
+220719139519;IKS-301;Inxhinieria softuerike;IKS;3
+250719151401;PER-103;Fizika 1;PER;1
+250719151401;PER-101;Matematika 1;PER;1
+250719151401;PER-102;Matematika 2;PER;1
+250719151401;PER-104;Fizika 2;PER;1
+200719185869;IKS-303;Kompajlerët;IKS;3
+200719185869;IKS-304;Sistemet e kontrollit;IKS;3
+200719185869;IKS-305;Antenat dhe propagimi;IKS;3
+200719185869;IKS-301;Inxhinieria softuerike;IKS;3
+200719185869;EAR-302;Programimi në ueb;EAR;3
+190719137265;IKS-301;Inxhinieria softuerike;IKS;3
+190719137265;IKS-305;Antenat dhe propagimi;IKS;3
+190719137265;IKS-302;Siguria e informacionit;IKS;3
+190719137265;IKS-304;Sistemet e kontrollit;IKS;3
+210719112594;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+210719112594;IKS-205;Teoria e sistemeve;IKS;2
+210719112594;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719112594;IKS-202;Qarqet elektrike;IKS;2
+220719167534;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719167534;EAR-201;Bazat e të dhënave;EAR;2
+220719167534;EAR-202;Elektronika;EAR;2
+220719167534;EAR-204;Metodat numerike;EAR;2
+220719167534;EAR-205;Makinat elektrike 1;EAR;2
+190719184619;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719184619;TEL-203;Matjet elektrike;TEL;2
+190719184619;TEL-204;Sistemet operative;TEL;2
+190719184619;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719159312;PER-103;Fizika 1;PER;1
+240719159312;PER-104;Fizika 2;PER;1
+240719159312;PER-102;Matematika 2;PER;1
+240719159312;PER-106;Programimi në C++;PER;1
+240719159312;PER-105;Bazat e elektroteknikës;PER;1
+210719182910;PER-105;Bazat e elektroteknikës;PER;1
+210719182910;PER-104;Fizika 2;PER;1
+210719182910;PER-103;Fizika 1;PER;1
+210719182910;PER-101;Matematika 1;PER;1
+210719182910;PER-102;Matematika 2;PER;1
+210719182910;PER-106;Programimi në C++;PER;1
+230719186640;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719186640;EAR-202;Elektronika;EAR;2
+230719186640;EAR-204;Metodat numerike;EAR;2
+230719186640;EAR-201;Bazat e të dhënave;EAR;2
+200719158474;TEL-203;Matjet elektrike;TEL;2
+200719158474;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719158474;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719158463;PER-103;Fizika 1;PER;1
+250719158463;PER-106;Programimi në C++;PER;1
+250719158463;PER-102;Matematika 2;PER;1
+250719158463;PER-105;Bazat e elektroteknikës;PER;1
+250719158463;PER-101;Matematika 1;PER;1
+250719174018;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719174018;EAR-303;Automatika;EAR;3
+250719174018;EAR-304;Mikrokontrollerët;EAR;3
+250719174018;EAR-302;Programimi në ueb;EAR;3
+250719174018;EAR-301;Rrjetat kompjuterike;EAR;3
+230719162303;EAR-302;Programimi në ueb;EAR;3
+230719162303;EAR-305;Rrjetat telekomunikuese;EAR;3
+230719162303;EAR-301;Rrjetat kompjuterike;EAR;3
+230719162303;EAR-303;Automatika;EAR;3
+230719162303;EAR-304;Mikrokontrollerët;EAR;3
+250719115886;PER-104;Fizika 2;PER;1
+250719115886;PER-101;Matematika 1;PER;1
+250719115886;PER-102;Matematika 2;PER;1
+250719115886;PER-103;Fizika 1;PER;1
+250719115886;PER-106;Programimi në C++;PER;1
+250719115886;PER-105;Bazat e elektroteknikës;PER;1
+210719182408;PER-103;Fizika 1;PER;1
+210719182408;PER-102;Matematika 2;PER;1
+210719182408;PER-101;Matematika 1;PER;1
+200719143754;TEL-204;Sistemet operative;TEL;2
+200719143754;TEL-203;Matjet elektrike;TEL;2
+200719143754;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719152251;PER-106;Programimi në C++;PER;1
+190719152251;PER-102;Matematika 2;PER;1
+190719152251;PER-105;Bazat e elektroteknikës;PER;1
+190719152251;PER-104;Fizika 2;PER;1
+200719149781;IKS-303;Kompajlerët;IKS;3
+200719149781;IKS-304;Sistemet e kontrollit;IKS;3
+200719149781;IKS-302;Siguria e informacionit;IKS;3
+200719149781;IKS-301;Inxhinieria softuerike;IKS;3
+200719149781;IKS-305;Antenat dhe propagimi;IKS;3
+240719157561;IKS-305;Antenat dhe propagimi;IKS;3
+240719157561;IKS-301;Inxhinieria softuerike;IKS;3
+240719157561;IKS-303;Kompajlerët;IKS;3
+240719157561;IKS-304;Sistemet e kontrollit;IKS;3
+240719157561;IKS-302;Siguria e informacionit;IKS;3
+210719134258;PER-103;Fizika 1;PER;1
+210719134258;PER-102;Matematika 2;PER;1
+210719134258;PER-101;Matematika 1;PER;1
+210719134258;PER-106;Programimi në C++;PER;1
+190719143976;IKS-304;Sistemet e kontrollit;IKS;3
+190719143976;IKS-305;Antenat dhe propagimi;IKS;3
+190719143976;IKS-301;Inxhinieria softuerike;IKS;3
+190719143976;IKS-303;Kompajlerët;IKS;3
+190719143976;IKS-302;Siguria e informacionit;IKS;3
+190719143976;PER-102;Matematika 2;PER;1
+250719113086;IKS-301;Inxhinieria softuerike;IKS;3
+250719113086;IKS-302;Siguria e informacionit;IKS;3
+250719113086;IKS-303;Kompajlerët;IKS;3
+230719152742;IKS-205;Teoria e sistemeve;IKS;2
+230719152742;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719152742;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719152742;IKS-202;Qarqet elektrike;IKS;2
+240719197238;PER-103;Fizika 1;PER;1
+240719197238;PER-104;Fizika 2;PER;1
+240719197238;PER-105;Bazat e elektroteknikës;PER;1
+240719197238;PER-101;Matematika 1;PER;1
+240719197238;PER-106;Programimi në C++;PER;1
+240719141528;PER-106;Programimi në C++;PER;1
+240719141528;PER-105;Bazat e elektroteknikës;PER;1
+240719141528;PER-102;Matematika 2;PER;1
+240719141528;PER-101;Matematika 1;PER;1
+240719141528;PER-103;Fizika 1;PER;1
+240719141528;PER-104;Fizika 2;PER;1
+200719151616;TEL-302;Sistemet e shpërndara;TEL;3
+200719151616;TEL-304;Komunikimet pa tel;TEL;3
+200719151616;TEL-303;Robotika;TEL;3
+240719187080;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719187080;TEL-204;Sistemet operative;TEL;2
+240719187080;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719187080;TEL-203;Matjet elektrike;TEL;2
+240719187080;TEL-205;Elektronika digjitale;TEL;2
+240719187080;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719185581;EAR-202;Elektronika;EAR;2
+230719185581;EAR-205;Makinat elektrike 1;EAR;2
+230719185581;EAR-201;Bazat e të dhënave;EAR;2
+190719187727;PER-103;Fizika 1;PER;1
+190719187727;PER-101;Matematika 1;PER;1
+190719187727;PER-102;Matematika 2;PER;1
+190719176267;PER-101;Matematika 1;PER;1
+190719176267;PER-104;Fizika 2;PER;1
+190719176267;PER-102;Matematika 2;PER;1
+190719176267;PER-106;Programimi në C++;PER;1
+190719176267;PER-103;Fizika 1;PER;1
+230719185529;PER-102;Matematika 2;PER;1
+230719185529;PER-106;Programimi në C++;PER;1
+230719185529;PER-104;Fizika 2;PER;1
+220719147211;PER-104;Fizika 2;PER;1
+220719147211;PER-106;Programimi në C++;PER;1
+220719147211;PER-105;Bazat e elektroteknikës;PER;1
+220719147211;PER-103;Fizika 1;PER;1
+220719147211;PER-101;Matematika 1;PER;1
+200719186640;PER-105;Bazat e elektroteknikës;PER;1
+200719186640;PER-102;Matematika 2;PER;1
+200719186640;PER-104;Fizika 2;PER;1
+200719186640;PER-106;Programimi në C++;PER;1
+220719127432;TEL-204;Sistemet operative;TEL;2
+220719127432;TEL-201;Sinjalet dhe sistemet;TEL;2
+220719127432;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719127432;TEL-205;Elektronika digjitale;TEL;2
+220719127432;TEL-203;Matjet elektrike;TEL;2
+220719127432;PER-106;Programimi në C++;PER;1
+200719137270;EAR-202;Elektronika;EAR;2
+200719137270;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719137270;EAR-205;Makinat elektrike 1;EAR;2
+200719137270;EAR-201;Bazat e të dhënave;EAR;2
+200719137270;EAR-204;Metodat numerike;EAR;2
+220719146645;PER-106;Programimi në C++;PER;1
+220719146645;PER-104;Fizika 2;PER;1
+220719146645;PER-101;Matematika 1;PER;1
+220719146645;PER-103;Fizika 1;PER;1
+220719146645;PER-105;Bazat e elektroteknikës;PER;1
+240719146337;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719146337;TEL-204;Sistemet operative;TEL;2
+240719146337;TEL-205;Elektronika digjitale;TEL;2
+240719146337;TEL-203;Matjet elektrike;TEL;2
+240719146337;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719195141;EAR-303;Automatika;EAR;3
+200719195141;EAR-304;Mikrokontrollerët;EAR;3
+200719195141;EAR-305;Rrjetat telekomunikuese;EAR;3
+200719195141;EAR-301;Rrjetat kompjuterike;EAR;3
+200719195141;EAR-302;Programimi në ueb;EAR;3
+240719169157;PER-104;Fizika 2;PER;1
+240719169157;PER-106;Programimi në C++;PER;1
+240719169157;PER-102;Matematika 2;PER;1
+240719169157;PER-101;Matematika 1;PER;1
+240719169157;PER-103;Fizika 1;PER;1
+230719136420;IKS-305;Antenat dhe propagimi;IKS;3
+230719136420;IKS-304;Sistemet e kontrollit;IKS;3
+230719136420;IKS-301;Inxhinieria softuerike;IKS;3
+230719136420;IKS-302;Siguria e informacionit;IKS;3
+230719136420;IKS-303;Kompajlerët;IKS;3
+230719136420;IKS-202;Qarqet elektrike;IKS;2
+230719180292;TEL-205;Elektronika digjitale;TEL;2
+230719180292;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719180292;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719180292;TEL-203;Matjet elektrike;TEL;2
+240719160712;TEL-302;Sistemet e shpërndara;TEL;3
+240719160712;TEL-301;Inteligjenca artificiale;TEL;3
+240719160712;TEL-305;Sistemet e energjisë;TEL;3
+240719152899;EAR-304;Mikrokontrollerët;EAR;3
+240719152899;EAR-302;Programimi në ueb;EAR;3
+240719152899;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719152899;EAR-303;Automatika;EAR;3
+220719116230;IKS-301;Inxhinieria softuerike;IKS;3
+220719116230;IKS-304;Sistemet e kontrollit;IKS;3
+220719116230;IKS-305;Antenat dhe propagimi;IKS;3
+220719116230;IKS-303;Kompajlerët;IKS;3
+220719116230;IKS-302;Siguria e informacionit;IKS;3
+220719165942;PER-104;Fizika 2;PER;1
+220719165942;PER-106;Programimi në C++;PER;1
+220719165942;PER-105;Bazat e elektroteknikës;PER;1
+200719107866;EAR-305;Rrjetat telekomunikuese;EAR;3
+200719107866;EAR-302;Programimi në ueb;EAR;3
+200719107866;EAR-301;Rrjetat kompjuterike;EAR;3
+250719179967;TEL-303;Robotika;TEL;3
+250719179967;TEL-304;Komunikimet pa tel;TEL;3
+250719179967;TEL-305;Sistemet e energjisë;TEL;3
+250719179967;TEL-302;Sistemet e shpërndara;TEL;3
+240719100359;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719100359;TEL-203;Matjet elektrike;TEL;2
+240719100359;TEL-204;Sistemet operative;TEL;2
+240719100359;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719100359;TEL-205;Elektronika digjitale;TEL;2
+210719105299;EAR-302;Programimi në ueb;EAR;3
+210719105299;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719105299;EAR-301;Rrjetat kompjuterike;EAR;3
+210719105299;EAR-303;Automatika;EAR;3
+210719176254;PER-102;Matematika 2;PER;1
+210719176254;PER-106;Programimi në C++;PER;1
+210719176254;PER-103;Fizika 1;PER;1
+210719176254;PER-104;Fizika 2;PER;1
+210719176254;PER-105;Bazat e elektroteknikës;PER;1
+210719176254;PER-101;Matematika 1;PER;1
+240719141969;IKS-303;Kompajlerët;IKS;3
+240719141969;IKS-304;Sistemet e kontrollit;IKS;3
+240719141969;IKS-305;Antenat dhe propagimi;IKS;3
+230719131362;EAR-305;Rrjetat telekomunikuese;EAR;3
+230719131362;EAR-302;Programimi në ueb;EAR;3
+230719131362;EAR-303;Automatika;EAR;3
+230719131362;EAR-304;Mikrokontrollerët;EAR;3
+230719131362;EAR-301;Rrjetat kompjuterike;EAR;3
+220719153658;PER-105;Bazat e elektroteknikës;PER;1
+220719153658;PER-101;Matematika 1;PER;1
+220719153658;PER-106;Programimi në C++;PER;1
+220719153658;PER-102;Matematika 2;PER;1
+240719160939;PER-105;Bazat e elektroteknikës;PER;1
+240719160939;PER-103;Fizika 1;PER;1
+240719160939;PER-104;Fizika 2;PER;1
+240719160939;PER-102;Matematika 2;PER;1
+240719160939;PER-106;Programimi në C++;PER;1
+230719199773;PER-106;Programimi në C++;PER;1
+230719199773;PER-104;Fizika 2;PER;1
+230719199773;PER-102;Matematika 2;PER;1
+200719127398;PER-102;Matematika 2;PER;1
+200719127398;PER-106;Programimi në C++;PER;1
+200719127398;PER-101;Matematika 1;PER;1
+200719127398;PER-105;Bazat e elektroteknikës;PER;1
+200719127398;PER-103;Fizika 1;PER;1
+200719127398;PER-104;Fizika 2;PER;1
+230719163468;PER-101;Matematika 1;PER;1
+230719163468;PER-102;Matematika 2;PER;1
+230719163468;PER-105;Bazat e elektroteknikës;PER;1
+230719163468;PER-104;Fizika 2;PER;1
+230719163468;PER-106;Programimi në C++;PER;1
+240719131383;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719131383;TEL-203;Matjet elektrike;TEL;2
+240719131383;TEL-204;Sistemet operative;TEL;2
+210719150900;IKS-301;Inxhinieria softuerike;IKS;3
+210719150900;IKS-302;Siguria e informacionit;IKS;3
+210719150900;IKS-303;Kompajlerët;IKS;3
+220719149586;TEL-302;Sistemet e shpërndara;TEL;3
+220719149586;TEL-303;Robotika;TEL;3
+220719149586;TEL-301;Inteligjenca artificiale;TEL;3
+220719149586;TEL-304;Komunikimet pa tel;TEL;3
+220719149586;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719185200;EAR-201;Bazat e të dhënave;EAR;2
+230719185200;EAR-202;Elektronika;EAR;2
+230719185200;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719185200;EAR-204;Metodat numerike;EAR;2
+250719103363;EAR-304;Mikrokontrollerët;EAR;3
+250719103363;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719103363;EAR-303;Automatika;EAR;3
+250719103363;EAR-301;Rrjetat kompjuterike;EAR;3
+220719131945;EAR-304;Mikrokontrollerët;EAR;3
+220719131945;EAR-301;Rrjetat kompjuterike;EAR;3
+220719131945;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719131945;EAR-302;Programimi në ueb;EAR;3
+220719131945;EAR-303;Automatika;EAR;3
+230719110129;EAR-204;Metodat numerike;EAR;2
+230719110129;EAR-205;Makinat elektrike 1;EAR;2
+230719110129;EAR-201;Bazat e të dhënave;EAR;2
+230719110129;EAR-202;Elektronika;EAR;2
+230719110129;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719157378;EAR-304;Mikrokontrollerët;EAR;3
+250719157378;EAR-301;Rrjetat kompjuterike;EAR;3
+250719157378;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719157378;EAR-302;Programimi në ueb;EAR;3
+250719157378;EAR-303;Automatika;EAR;3
+200719121071;EAR-201;Bazat e të dhënave;EAR;2
+200719121071;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719121071;EAR-205;Makinat elektrike 1;EAR;2
+200719121071;EAR-202;Elektronika;EAR;2
+230719178098;PER-105;Bazat e elektroteknikës;PER;1
+230719178098;PER-103;Fizika 1;PER;1
+230719178098;PER-106;Programimi në C++;PER;1
+230719140613;EAR-201;Bazat e të dhënave;EAR;2
+230719140613;EAR-202;Elektronika;EAR;2
+230719140613;EAR-204;Metodat numerike;EAR;2
+230719140613;EAR-205;Makinat elektrike 1;EAR;2
+230719140613;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719141847;TEL-204;Sistemet operative;TEL;2
+220719141847;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719141847;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719156724;PER-104;Fizika 2;PER;1
+210719156724;PER-103;Fizika 1;PER;1
+210719156724;PER-106;Programimi në C++;PER;1
+250719154694;PER-105;Bazat e elektroteknikës;PER;1
+250719154694;PER-102;Matematika 2;PER;1
+250719154694;PER-104;Fizika 2;PER;1
+250719154694;PER-106;Programimi në C++;PER;1
+250719154694;PER-103;Fizika 1;PER;1
+250719154694;PER-101;Matematika 1;PER;1
+220719148628;PER-101;Matematika 1;PER;1
+220719148628;PER-106;Programimi në C++;PER;1
+220719148628;PER-102;Matematika 2;PER;1
+220719148628;PER-105;Bazat e elektroteknikës;PER;1
+220719148628;PER-103;Fizika 1;PER;1
+250719145981;IKS-304;Sistemet e kontrollit;IKS;3
+250719145981;IKS-301;Inxhinieria softuerike;IKS;3
+250719145981;IKS-303;Kompajlerët;IKS;3
+250719145981;IKS-302;Siguria e informacionit;IKS;3
+220719105701;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719105701;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719105701;IKS-202;Qarqet elektrike;IKS;2
+200719152677;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719152677;TEL-205;Elektronika digjitale;TEL;2
+200719152677;TEL-203;Matjet elektrike;TEL;2
+240719188662;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719188662;EAR-303;Automatika;EAR;3
+240719188662;EAR-301;Rrjetat kompjuterike;EAR;3
+240719188662;EAR-304;Mikrokontrollerët;EAR;3
+240719188662;TEL-302;Sistemet e shpërndara;TEL;3
+250719197137;TEL-205;Elektronika digjitale;TEL;2
+250719197137;TEL-204;Sistemet operative;TEL;2
+250719197137;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719197137;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719197137;TEL-203;Matjet elektrike;TEL;2
+200719196942;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719196942;IKS-205;Teoria e sistemeve;IKS;2
+200719196942;IKS-202;Qarqet elektrike;IKS;2
+200719196942;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719196942;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719164355;PER-103;Fizika 1;PER;1
+230719164355;PER-104;Fizika 2;PER;1
+230719164355;PER-102;Matematika 2;PER;1
+230719164355;PER-101;Matematika 1;PER;1
+240719101289;PER-102;Matematika 2;PER;1
+240719101289;PER-104;Fizika 2;PER;1
+240719101289;PER-103;Fizika 1;PER;1
+200719128728;EAR-204;Metodat numerike;EAR;2
+200719128728;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719128728;EAR-201;Bazat e të dhënave;EAR;2
+200719128728;EAR-205;Makinat elektrike 1;EAR;2
+200719128728;EAR-202;Elektronika;EAR;2
+200719139495;IKS-303;Kompajlerët;IKS;3
+200719139495;IKS-305;Antenat dhe propagimi;IKS;3
+200719139495;IKS-301;Inxhinieria softuerike;IKS;3
+200719139495;IKS-302;Siguria e informacionit;IKS;3
+220719185861;IKS-301;Inxhinieria softuerike;IKS;3
+220719185861;IKS-302;Siguria e informacionit;IKS;3
+220719185861;IKS-304;Sistemet e kontrollit;IKS;3
+210719147962;EAR-304;Mikrokontrollerët;EAR;3
+210719147962;EAR-301;Rrjetat kompjuterike;EAR;3
+210719147962;EAR-302;Programimi në ueb;EAR;3
+210719147962;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719147962;EAR-303;Automatika;EAR;3
+250719131264;IKS-302;Siguria e informacionit;IKS;3
+250719131264;IKS-304;Sistemet e kontrollit;IKS;3
+250719131264;IKS-303;Kompajlerët;IKS;3
+240719100477;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+240719100477;IKS-202;Qarqet elektrike;IKS;2
+240719100477;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719100477;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+210719179648;IKS-205;Teoria e sistemeve;IKS;2
+210719179648;IKS-203;Probabiliteti dhe statistika;IKS;2
+210719179648;IKS-202;Qarqet elektrike;IKS;2
+210719179648;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719173950;PER-104;Fizika 2;PER;1
+220719173950;PER-102;Matematika 2;PER;1
+220719173950;PER-106;Programimi në C++;PER;1
+220719173950;PER-103;Fizika 1;PER;1
+190719101428;PER-101;Matematika 1;PER;1
+190719101428;PER-102;Matematika 2;PER;1
+190719101428;PER-104;Fizika 2;PER;1
+190719101428;PER-105;Bazat e elektroteknikës;PER;1
+190719101428;PER-106;Programimi në C++;PER;1
+190719101428;PER-103;Fizika 1;PER;1
+230719123713;EAR-304;Mikrokontrollerët;EAR;3
+230719123713;EAR-303;Automatika;EAR;3
+230719123713;EAR-302;Programimi në ueb;EAR;3
+230719123713;EAR-301;Rrjetat kompjuterike;EAR;3
+230719123713;EAR-305;Rrjetat telekomunikuese;EAR;3
+230719160525;TEL-204;Sistemet operative;TEL;2
+230719160525;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719160525;TEL-203;Matjet elektrike;TEL;2
+230719160525;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719160525;TEL-205;Elektronika digjitale;TEL;2
+220719198067;IKS-205;Teoria e sistemeve;IKS;2
+220719198067;IKS-202;Qarqet elektrike;IKS;2
+220719198067;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719198067;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719198067;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719119068;PER-101;Matematika 1;PER;1
+220719119068;PER-103;Fizika 1;PER;1
+220719119068;PER-105;Bazat e elektroteknikës;PER;1
+220719119068;PER-104;Fizika 2;PER;1
+240719120442;PER-103;Fizika 1;PER;1
+240719120442;PER-104;Fizika 2;PER;1
+240719120442;PER-102;Matematika 2;PER;1
+240719120442;PER-106;Programimi në C++;PER;1
+240719120442;PER-105;Bazat e elektroteknikës;PER;1
+240719120442;PER-101;Matematika 1;PER;1
+220719122700;PER-105;Bazat e elektroteknikës;PER;1
+220719122700;PER-104;Fizika 2;PER;1
+220719122700;PER-102;Matematika 2;PER;1
+220719122700;PER-106;Programimi në C++;PER;1
+230719172061;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719172061;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719172061;IKS-202;Qarqet elektrike;IKS;2
+220719136369;EAR-304;Mikrokontrollerët;EAR;3
+220719136369;EAR-303;Automatika;EAR;3
+220719136369;EAR-301;Rrjetat kompjuterike;EAR;3
+200719143963;IKS-202;Qarqet elektrike;IKS;2
+200719143963;IKS-205;Teoria e sistemeve;IKS;2
+200719143963;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719143963;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719176693;TEL-303;Robotika;TEL;3
+250719176693;TEL-305;Sistemet e energjisë;TEL;3
+250719176693;TEL-301;Inteligjenca artificiale;TEL;3
+250719176693;TEL-302;Sistemet e shpërndara;TEL;3
+250719176693;TEL-304;Komunikimet pa tel;TEL;3
+250719176693;TEL-204;Sistemet operative;TEL;2
+230719157605;PER-101;Matematika 1;PER;1
+230719157605;PER-103;Fizika 1;PER;1
+230719157605;PER-106;Programimi në C++;PER;1
+230719157605;PER-104;Fizika 2;PER;1
+230719157605;PER-102;Matematika 2;PER;1
+230719157605;PER-105;Bazat e elektroteknikës;PER;1
+240719145965;PER-103;Fizika 1;PER;1
+240719145965;PER-105;Bazat e elektroteknikës;PER;1
+240719145965;PER-106;Programimi në C++;PER;1
+250719106401;IKS-305;Antenat dhe propagimi;IKS;3
+250719106401;IKS-302;Siguria e informacionit;IKS;3
+250719106401;IKS-301;Inxhinieria softuerike;IKS;3
+250719106401;IKS-303;Kompajlerët;IKS;3
+190719183715;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719183715;TEL-203;Matjet elektrike;TEL;2
+190719183715;TEL-205;Elektronika digjitale;TEL;2
+190719183715;TEL-204;Sistemet operative;TEL;2
+220719136343;PER-102;Matematika 2;PER;1
+220719136343;PER-101;Matematika 1;PER;1
+220719136343;PER-104;Fizika 2;PER;1
+200719157216;PER-104;Fizika 2;PER;1
+200719157216;PER-102;Matematika 2;PER;1
+200719157216;PER-105;Bazat e elektroteknikës;PER;1
+230719160847;TEL-303;Robotika;TEL;3
+230719160847;TEL-302;Sistemet e shpërndara;TEL;3
+230719160847;TEL-304;Komunikimet pa tel;TEL;3
+230719160847;TEL-305;Sistemet e energjisë;TEL;3
+230719160847;TEL-301;Inteligjenca artificiale;TEL;3
+200719111690;PER-103;Fizika 1;PER;1
+200719111690;PER-105;Bazat e elektroteknikës;PER;1
+200719111690;PER-106;Programimi në C++;PER;1
+210719121681;PER-105;Bazat e elektroteknikës;PER;1
+210719121681;PER-106;Programimi në C++;PER;1
+210719121681;PER-103;Fizika 1;PER;1
+210719121681;PER-102;Matematika 2;PER;1
+210719121681;PER-101;Matematika 1;PER;1
+210719121681;PER-104;Fizika 2;PER;1
+210719146577;IKS-203;Probabiliteti dhe statistika;IKS;2
+210719146577;IKS-205;Teoria e sistemeve;IKS;2
+210719146577;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719146577;IKS-202;Qarqet elektrike;IKS;2
+210719146577;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719165153;EAR-204;Metodat numerike;EAR;2
+240719165153;EAR-201;Bazat e të dhënave;EAR;2
+240719165153;EAR-205;Makinat elektrike 1;EAR;2
+240719165153;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719109759;EAR-204;Metodat numerike;EAR;2
+220719109759;EAR-205;Makinat elektrike 1;EAR;2
+220719109759;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719109759;EAR-201;Bazat e të dhënave;EAR;2
+200719186427;PER-105;Bazat e elektroteknikës;PER;1
+200719186427;PER-104;Fizika 2;PER;1
+200719186427;PER-102;Matematika 2;PER;1
+250719155737;PER-104;Fizika 2;PER;1
+250719155737;PER-103;Fizika 1;PER;1
+250719155737;PER-101;Matematika 1;PER;1
+250719155737;PER-106;Programimi në C++;PER;1
+190719189363;EAR-204;Metodat numerike;EAR;2
+190719189363;EAR-202;Elektronika;EAR;2
+190719189363;EAR-201;Bazat e të dhënave;EAR;2
+220719122680;EAR-204;Metodat numerike;EAR;2
+220719122680;EAR-205;Makinat elektrike 1;EAR;2
+220719122680;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719122680;EAR-201;Bazat e të dhënave;EAR;2
+250719130423;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719130423;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+250719130423;IKS-202;Qarqet elektrike;IKS;2
+250719130423;PER-103;Fizika 1;PER;1
+220719146409;TEL-301;Inteligjenca artificiale;TEL;3
+220719146409;TEL-303;Robotika;TEL;3
+220719146409;TEL-304;Komunikimet pa tel;TEL;3
+220719146409;TEL-305;Sistemet e energjisë;TEL;3
+200719158288;TEL-301;Inteligjenca artificiale;TEL;3
+200719158288;TEL-305;Sistemet e energjisë;TEL;3
+200719158288;TEL-303;Robotika;TEL;3
+200719158288;TEL-304;Komunikimet pa tel;TEL;3
+200719158288;TEL-302;Sistemet e shpërndara;TEL;3
+190719186028;IKS-305;Antenat dhe propagimi;IKS;3
+190719186028;IKS-302;Siguria e informacionit;IKS;3
+190719186028;IKS-301;Inxhinieria softuerike;IKS;3
+190719186028;IKS-303;Kompajlerët;IKS;3
+190719186028;IKS-304;Sistemet e kontrollit;IKS;3
+200719175290;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719175290;TEL-204;Sistemet operative;TEL;2
+200719175290;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719175290;TEL-203;Matjet elektrike;TEL;2
+200719175290;TEL-205;Elektronika digjitale;TEL;2
+210719152503;TEL-204;Sistemet operative;TEL;2
+210719152503;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719152503;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719152503;TEL-205;Elektronika digjitale;TEL;2
+210719152503;TEL-203;Matjet elektrike;TEL;2
+210719145171;IKS-305;Antenat dhe propagimi;IKS;3
+210719145171;IKS-302;Siguria e informacionit;IKS;3
+210719145171;IKS-301;Inxhinieria softuerike;IKS;3
+210719145171;IKS-304;Sistemet e kontrollit;IKS;3
+230719174706;TEL-303;Robotika;TEL;3
+230719174706;TEL-302;Sistemet e shpërndara;TEL;3
+230719174706;TEL-301;Inteligjenca artificiale;TEL;3
+230719174706;TEL-304;Komunikimet pa tel;TEL;3
+230719174706;TEL-204;Sistemet operative;TEL;2
+230719174706;TEL-203;Matjet elektrike;TEL;2
+250719114130;IKS-303;Kompajlerët;IKS;3
+250719114130;IKS-305;Antenat dhe propagimi;IKS;3
+250719114130;IKS-302;Siguria e informacionit;IKS;3
+250719114130;IKS-304;Sistemet e kontrollit;IKS;3
+220719127266;EAR-304;Mikrokontrollerët;EAR;3
+220719127266;EAR-302;Programimi në ueb;EAR;3
+220719127266;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719127266;EAR-301;Rrjetat kompjuterike;EAR;3
+220719127266;EAR-303;Automatika;EAR;3
+200719108402;TEL-302;Sistemet e shpërndara;TEL;3
+200719108402;TEL-305;Sistemet e energjisë;TEL;3
+200719108402;TEL-304;Komunikimet pa tel;TEL;3
+200719108402;TEL-303;Robotika;TEL;3
+200719108402;TEL-301;Inteligjenca artificiale;TEL;3
+200719184405;IKS-304;Sistemet e kontrollit;IKS;3
+200719184405;IKS-301;Inxhinieria softuerike;IKS;3
+200719184405;IKS-303;Kompajlerët;IKS;3
+200719184405;IKS-305;Antenat dhe propagimi;IKS;3
+200719184405;IKS-302;Siguria e informacionit;IKS;3
+200719184405;PER-101;Matematika 1;PER;1
+210719199788;TEL-302;Sistemet e shpërndara;TEL;3
+210719199788;TEL-304;Komunikimet pa tel;TEL;3
+210719199788;TEL-301;Inteligjenca artificiale;TEL;3
+210719199788;TEL-303;Robotika;TEL;3
+210719199788;TEL-305;Sistemet e energjisë;TEL;3
+240719150218;EAR-201;Bazat e të dhënave;EAR;2
+240719150218;EAR-204;Metodat numerike;EAR;2
+240719150218;EAR-202;Elektronika;EAR;2
+240719150218;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719184898;PER-106;Programimi në C++;PER;1
+240719184898;PER-104;Fizika 2;PER;1
+240719184898;PER-101;Matematika 1;PER;1
+230719100632;EAR-204;Metodat numerike;EAR;2
+230719100632;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719100632;EAR-205;Makinat elektrike 1;EAR;2
+230719100632;EAR-201;Bazat e të dhënave;EAR;2
+230719100632;EAR-202;Elektronika;EAR;2
+200719154946;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719154946;TEL-203;Matjet elektrike;TEL;2
+200719154946;TEL-205;Elektronika digjitale;TEL;2
+200719154946;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+210719195371;PER-105;Bazat e elektroteknikës;PER;1
+210719195371;PER-101;Matematika 1;PER;1
+210719195371;PER-103;Fizika 1;PER;1
+210719195371;PER-102;Matematika 2;PER;1
+210719195371;PER-104;Fizika 2;PER;1
+200719143260;PER-101;Matematika 1;PER;1
+200719143260;PER-104;Fizika 2;PER;1
+200719143260;PER-105;Bazat e elektroteknikës;PER;1
+200719143260;PER-102;Matematika 2;PER;1
+200719143260;PER-103;Fizika 1;PER;1
+200719177595;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719177595;IKS-205;Teoria e sistemeve;IKS;2
+200719177595;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719177595;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719177595;IKS-202;Qarqet elektrike;IKS;2
+200719197004;PER-102;Matematika 2;PER;1
+200719197004;PER-105;Bazat e elektroteknikës;PER;1
+200719197004;PER-103;Fizika 1;PER;1
+200719197004;PER-106;Programimi në C++;PER;1
+200719197004;PER-101;Matematika 1;PER;1
+220719119902;PER-102;Matematika 2;PER;1
+220719119902;PER-101;Matematika 1;PER;1
+220719119902;PER-103;Fizika 1;PER;1
+220719119902;PER-106;Programimi në C++;PER;1
+220719119902;PER-105;Bazat e elektroteknikës;PER;1
+230719163258;PER-102;Matematika 2;PER;1
+230719163258;PER-106;Programimi në C++;PER;1
+230719163258;PER-104;Fizika 2;PER;1
+230719163258;PER-101;Matematika 1;PER;1
+230719163258;PER-103;Fizika 1;PER;1
+230719163258;PER-105;Bazat e elektroteknikës;PER;1
+200719151794;PER-104;Fizika 2;PER;1
+200719151794;PER-102;Matematika 2;PER;1
+200719151794;PER-105;Bazat e elektroteknikës;PER;1
+240719168010;PER-103;Fizika 1;PER;1
+240719168010;PER-104;Fizika 2;PER;1
+240719168010;PER-101;Matematika 1;PER;1
+240719168010;PER-105;Bazat e elektroteknikës;PER;1
+240719168010;PER-102;Matematika 2;PER;1
+240719168010;PER-106;Programimi në C++;PER;1
+190719162718;TEL-203;Matjet elektrike;TEL;2
+190719162718;TEL-205;Elektronika digjitale;TEL;2
+190719162718;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719162718;TEL-201;Sinjalet dhe sistemet;TEL;2
+190719162718;TEL-204;Sistemet operative;TEL;2
+240719168324;EAR-302;Programimi në ueb;EAR;3
+240719168324;EAR-303;Automatika;EAR;3
+240719168324;EAR-304;Mikrokontrollerët;EAR;3
+240719168324;EAR-301;Rrjetat kompjuterike;EAR;3
+210719100476;PER-102;Matematika 2;PER;1
+210719100476;PER-103;Fizika 1;PER;1
+210719100476;PER-104;Fizika 2;PER;1
+210719100476;PER-105;Bazat e elektroteknikës;PER;1
+210719100476;PER-106;Programimi në C++;PER;1
+190719195151;PER-105;Bazat e elektroteknikës;PER;1
+190719195151;PER-106;Programimi në C++;PER;1
+190719195151;PER-104;Fizika 2;PER;1
+190719195151;PER-103;Fizika 1;PER;1
+190719195151;PER-102;Matematika 2;PER;1
+190719195151;PER-101;Matematika 1;PER;1
+190719128327;PER-102;Matematika 2;PER;1
+190719128327;PER-105;Bazat e elektroteknikës;PER;1
+190719128327;PER-103;Fizika 1;PER;1
+190719128327;PER-101;Matematika 1;PER;1
+190719128327;PER-104;Fizika 2;PER;1
+190719128327;PER-106;Programimi në C++;PER;1
+190719157374;TEL-204;Sistemet operative;TEL;2
+190719157374;TEL-205;Elektronika digjitale;TEL;2
+190719157374;TEL-201;Sinjalet dhe sistemet;TEL;2
+190719157374;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719172123;PER-101;Matematika 1;PER;1
+200719172123;PER-102;Matematika 2;PER;1
+200719172123;PER-105;Bazat e elektroteknikës;PER;1
+200719172123;PER-104;Fizika 2;PER;1
+210719145849;PER-104;Fizika 2;PER;1
+210719145849;PER-106;Programimi në C++;PER;1
+210719145849;PER-102;Matematika 2;PER;1
+250719199147;IKS-202;Qarqet elektrike;IKS;2
+250719199147;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719199147;IKS-205;Teoria e sistemeve;IKS;2
+250719199147;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+250719199147;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719138874;TEL-201;Sinjalet dhe sistemet;TEL;2
+220719138874;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719138874;TEL-205;Elektronika digjitale;TEL;2
+220719138874;TEL-203;Matjet elektrike;TEL;2
+220719138874;TEL-204;Sistemet operative;TEL;2
+220719159917;TEL-203;Matjet elektrike;TEL;2
+220719159917;TEL-201;Sinjalet dhe sistemet;TEL;2
+220719159917;TEL-204;Sistemet operative;TEL;2
+220719159917;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719159917;TEL-205;Elektronika digjitale;TEL;2
+220719159917;PER-105;Bazat e elektroteknikës;PER;1
+250719110686;PER-106;Programimi në C++;PER;1
+250719110686;PER-101;Matematika 1;PER;1
+250719110686;PER-103;Fizika 1;PER;1
+230719106263;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719106263;IKS-203;Probabiliteti dhe statistika;IKS;2
+230719106263;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719106263;IKS-205;Teoria e sistemeve;IKS;2
+230719106263;PER-104;Fizika 2;PER;1
+210719127300;TEL-203;Matjet elektrike;TEL;2
+210719127300;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719127300;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719106939;PER-106;Programimi në C++;PER;1
+200719106939;PER-105;Bazat e elektroteknikës;PER;1
+200719106939;PER-101;Matematika 1;PER;1
+200719106939;PER-102;Matematika 2;PER;1
+200719106939;PER-104;Fizika 2;PER;1
+250719183897;TEL-303;Robotika;TEL;3
+250719183897;TEL-304;Komunikimet pa tel;TEL;3
+250719183897;TEL-301;Inteligjenca artificiale;TEL;3
+250719183897;TEL-305;Sistemet e energjisë;TEL;3
+250719101243;PER-103;Fizika 1;PER;1
+250719101243;PER-102;Matematika 2;PER;1
+250719101243;PER-101;Matematika 1;PER;1
+250719101243;PER-104;Fizika 2;PER;1
+190719164424;PER-103;Fizika 1;PER;1
+190719164424;PER-101;Matematika 1;PER;1
+190719164424;PER-105;Bazat e elektroteknikës;PER;1
+190719164424;PER-104;Fizika 2;PER;1
+190719164424;PER-102;Matematika 2;PER;1
+190719164424;PER-106;Programimi në C++;PER;1
+230719173529;PER-104;Fizika 2;PER;1
+230719173529;PER-103;Fizika 1;PER;1
+230719173529;PER-105;Bazat e elektroteknikës;PER;1
+230719173529;PER-102;Matematika 2;PER;1
+230719173529;PER-106;Programimi në C++;PER;1
+240719189034;PER-102;Matematika 2;PER;1
+240719189034;PER-103;Fizika 1;PER;1
+240719189034;PER-101;Matematika 1;PER;1
+250719185615;TEL-305;Sistemet e energjisë;TEL;3
+250719185615;TEL-302;Sistemet e shpërndara;TEL;3
+250719185615;TEL-303;Robotika;TEL;3
+250719185615;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719195224;PER-104;Fizika 2;PER;1
+240719195224;PER-106;Programimi në C++;PER;1
+240719195224;PER-105;Bazat e elektroteknikës;PER;1
+240719195224;PER-101;Matematika 1;PER;1
+240719195224;PER-102;Matematika 2;PER;1
+210719183476;TEL-305;Sistemet e energjisë;TEL;3
+210719183476;TEL-303;Robotika;TEL;3
+210719183476;TEL-302;Sistemet e shpërndara;TEL;3
+210719183476;TEL-301;Inteligjenca artificiale;TEL;3
+210719131583;IKS-302;Siguria e informacionit;IKS;3
+210719131583;IKS-304;Sistemet e kontrollit;IKS;3
+210719131583;IKS-303;Kompajlerët;IKS;3
+210719131583;PER-104;Fizika 2;PER;1
+190719130214;PER-103;Fizika 1;PER;1
+190719130214;PER-106;Programimi në C++;PER;1
+190719130214;PER-101;Matematika 1;PER;1
+190719130214;PER-104;Fizika 2;PER;1
+240719153225;EAR-302;Programimi në ueb;EAR;3
+240719153225;EAR-301;Rrjetat kompjuterike;EAR;3
+240719153225;EAR-303;Automatika;EAR;3
+240719153225;EAR-304;Mikrokontrollerët;EAR;3
+240719153225;IKS-304;Sistemet e kontrollit;IKS;3
+200719159967;TEL-305;Sistemet e energjisë;TEL;3
+200719159967;TEL-301;Inteligjenca artificiale;TEL;3
+200719159967;TEL-302;Sistemet e shpërndara;TEL;3
+200719159967;TEL-304;Komunikimet pa tel;TEL;3
+200719159967;TEL-303;Robotika;TEL;3
+190719186922;TEL-204;Sistemet operative;TEL;2
+190719186922;TEL-203;Matjet elektrike;TEL;2
+190719186922;TEL-201;Sinjalet dhe sistemet;TEL;2
+190719186922;TEL-205;Elektronika digjitale;TEL;2
+190719186922;TEL-202;Programimi i orientuar në objekte;TEL;2
+230719100972;EAR-304;Mikrokontrollerët;EAR;3
+230719100972;EAR-303;Automatika;EAR;3
+230719100972;EAR-301;Rrjetat kompjuterike;EAR;3
+230719100972;EAR-302;Programimi në ueb;EAR;3
+230719100972;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719195597;IKS-202;Qarqet elektrike;IKS;2
+210719195597;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+210719195597;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719195597;IKS-203;Probabiliteti dhe statistika;IKS;2
+210719195597;IKS-205;Teoria e sistemeve;IKS;2
+210719195597;PER-105;Bazat e elektroteknikës;PER;1
+190719156822;PER-101;Matematika 1;PER;1
+190719156822;PER-103;Fizika 1;PER;1
+190719156822;PER-105;Bazat e elektroteknikës;PER;1
+190719156822;PER-106;Programimi në C++;PER;1
+250719126282;PER-105;Bazat e elektroteknikës;PER;1
+250719126282;PER-102;Matematika 2;PER;1
+250719126282;PER-101;Matematika 1;PER;1
+250719126282;PER-103;Fizika 1;PER;1
+250719126282;PER-106;Programimi në C++;PER;1
+250719126282;PER-104;Fizika 2;PER;1
+190719137033;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+190719137033;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+190719137033;IKS-203;Probabiliteti dhe statistika;IKS;2
+190719137033;IKS-205;Teoria e sistemeve;IKS;2
+190719137033;IKS-202;Qarqet elektrike;IKS;2
+200719115222;IKS-305;Antenat dhe propagimi;IKS;3
+200719115222;IKS-302;Siguria e informacionit;IKS;3
+200719115222;IKS-304;Sistemet e kontrollit;IKS;3
+200719115222;IKS-301;Inxhinieria softuerike;IKS;3
+250719184659;PER-102;Matematika 2;PER;1
+250719184659;PER-103;Fizika 1;PER;1
+250719184659;PER-105;Bazat e elektroteknikës;PER;1
+250719184659;PER-101;Matematika 1;PER;1
+250719184659;PER-104;Fizika 2;PER;1
+250719184659;PER-106;Programimi në C++;PER;1
+220719143935;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719143935;EAR-201;Bazat e të dhënave;EAR;2
+220719143935;EAR-204;Metodat numerike;EAR;2
+220719143935;EAR-202;Elektronika;EAR;2
+200719150640;EAR-301;Rrjetat kompjuterike;EAR;3
+200719150640;EAR-305;Rrjetat telekomunikuese;EAR;3
+200719150640;EAR-302;Programimi në ueb;EAR;3
+200719150640;EAR-303;Automatika;EAR;3
+200719150640;EAR-304;Mikrokontrollerët;EAR;3
+200719157736;EAR-304;Mikrokontrollerët;EAR;3
+200719157736;EAR-301;Rrjetat kompjuterike;EAR;3
+200719157736;EAR-302;Programimi në ueb;EAR;3
+200719157736;EAR-303;Automatika;EAR;3
+200719157736;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719134277;IKS-304;Sistemet e kontrollit;IKS;3
+240719134277;IKS-301;Inxhinieria softuerike;IKS;3
+240719134277;IKS-305;Antenat dhe propagimi;IKS;3
+240719134277;IKS-302;Siguria e informacionit;IKS;3
+240719134277;IKS-303;Kompajlerët;IKS;3
+230719105186;PER-101;Matematika 1;PER;1
+230719105186;PER-106;Programimi në C++;PER;1
+230719105186;PER-103;Fizika 1;PER;1
+230719105186;PER-104;Fizika 2;PER;1
+230719105186;PER-102;Matematika 2;PER;1
+230719150321;PER-106;Programimi në C++;PER;1
+230719150321;PER-101;Matematika 1;PER;1
+230719150321;PER-104;Fizika 2;PER;1
+230719138567;PER-103;Fizika 1;PER;1
+230719138567;PER-106;Programimi në C++;PER;1
+230719138567;PER-104;Fizika 2;PER;1
+230719138567;PER-101;Matematika 1;PER;1
+230719138567;PER-102;Matematika 2;PER;1
+200719142375;PER-101;Matematika 1;PER;1
+200719142375;PER-106;Programimi në C++;PER;1
+200719142375;PER-104;Fizika 2;PER;1
+200719142375;PER-103;Fizika 1;PER;1
+200719153202;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719153202;TEL-203;Matjet elektrike;TEL;2
+200719153202;TEL-205;Elektronika digjitale;TEL;2
+200719153202;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719153202;TEL-204;Sistemet operative;TEL;2
+190719153160;TEL-302;Sistemet e shpërndara;TEL;3
+190719153160;TEL-304;Komunikimet pa tel;TEL;3
+190719153160;TEL-301;Inteligjenca artificiale;TEL;3
+190719153160;TEL-305;Sistemet e energjisë;TEL;3
+190719153160;TEL-303;Robotika;TEL;3
+200719132987;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719132987;IKS-202;Qarqet elektrike;IKS;2
+200719132987;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719132987;IKS-205;Teoria e sistemeve;IKS;2
+200719132987;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+220719166341;EAR-201;Bazat e të dhënave;EAR;2
+220719166341;EAR-202;Elektronika;EAR;2
+220719166341;EAR-204;Metodat numerike;EAR;2
+220719166341;EAR-205;Makinat elektrike 1;EAR;2
+220719166341;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719170231;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719170231;EAR-301;Rrjetat kompjuterike;EAR;3
+240719170231;EAR-303;Automatika;EAR;3
+240719170231;EAR-204;Metodat numerike;EAR;2
+250719152864;EAR-201;Bazat e të dhënave;EAR;2
+250719152864;EAR-202;Elektronika;EAR;2
+250719152864;EAR-204;Metodat numerike;EAR;2
+250719152864;EAR-205;Makinat elektrike 1;EAR;2
+250719152864;EAR-203;Arkitektura e kompjuterëve;EAR;2
+190719163965;EAR-304;Mikrokontrollerët;EAR;3
+190719163965;EAR-301;Rrjetat kompjuterike;EAR;3
+190719163965;EAR-303;Automatika;EAR;3
+190719163965;EAR-302;Programimi në ueb;EAR;3
+220719115940;IKS-301;Inxhinieria softuerike;IKS;3
+220719115940;IKS-303;Kompajlerët;IKS;3
+220719115940;IKS-302;Siguria e informacionit;IKS;3
+220719115940;IKS-305;Antenat dhe propagimi;IKS;3
+220719115940;IKS-304;Sistemet e kontrollit;IKS;3
+220719115940;PER-105;Bazat e elektroteknikës;PER;1
+240719147304;IKS-303;Kompajlerët;IKS;3
+240719147304;IKS-304;Sistemet e kontrollit;IKS;3
+240719147304;IKS-302;Siguria e informacionit;IKS;3
+240719147304;IKS-301;Inxhinieria softuerike;IKS;3
+220719189886;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719189886;EAR-202;Elektronika;EAR;2
+220719189886;EAR-204;Metodat numerike;EAR;2
+220719189886;EAR-201;Bazat e të dhënave;EAR;2
+220719189886;EAR-205;Makinat elektrike 1;EAR;2
+220719189886;PER-105;Bazat e elektroteknikës;PER;1
+200719198607;PER-101;Matematika 1;PER;1
+200719198607;PER-106;Programimi në C++;PER;1
+200719198607;PER-105;Bazat e elektroteknikës;PER;1
+200719198607;PER-103;Fizika 1;PER;1
+200719198607;PER-104;Fizika 2;PER;1
+200719109464;TEL-301;Inteligjenca artificiale;TEL;3
+200719109464;TEL-302;Sistemet e shpërndara;TEL;3
+200719109464;TEL-304;Komunikimet pa tel;TEL;3
+200719109464;TEL-303;Robotika;TEL;3
+200719109464;TEL-305;Sistemet e energjisë;TEL;3
+190719142634;IKS-203;Probabiliteti dhe statistika;IKS;2
+190719142634;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+190719142634;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+190719142634;IKS-202;Qarqet elektrike;IKS;2
+190719142634;IKS-205;Teoria e sistemeve;IKS;2
+240719149828;IKS-301;Inxhinieria softuerike;IKS;3
+240719149828;IKS-303;Kompajlerët;IKS;3
+240719149828;IKS-305;Antenat dhe propagimi;IKS;3
+240719149828;IKS-304;Sistemet e kontrollit;IKS;3
+190719149404;EAR-302;Programimi në ueb;EAR;3
+190719149404;EAR-305;Rrjetat telekomunikuese;EAR;3
+190719149404;EAR-303;Automatika;EAR;3
+190719149404;PER-104;Fizika 2;PER;1
+190719174221;PER-101;Matematika 1;PER;1
+190719174221;PER-104;Fizika 2;PER;1
+190719174221;PER-102;Matematika 2;PER;1
+240719194041;IKS-301;Inxhinieria softuerike;IKS;3
+240719194041;IKS-304;Sistemet e kontrollit;IKS;3
+240719194041;IKS-302;Siguria e informacionit;IKS;3
+240719194041;IKS-305;Antenat dhe propagimi;IKS;3
+240719194041;IKS-303;Kompajlerët;IKS;3
+230719130024;TEL-305;Sistemet e energjisë;TEL;3
+230719130024;TEL-303;Robotika;TEL;3
+230719130024;TEL-304;Komunikimet pa tel;TEL;3
+230719130024;TEL-301;Inteligjenca artificiale;TEL;3
+230719130024;TEL-302;Sistemet e shpërndara;TEL;3
+210719188533;TEL-304;Komunikimet pa tel;TEL;3
+210719188533;TEL-301;Inteligjenca artificiale;TEL;3
+210719188533;TEL-302;Sistemet e shpërndara;TEL;3
+210719188533;TEL-305;Sistemet e energjisë;TEL;3
+210719188533;TEL-303;Robotika;TEL;3
+200719141201;IKS-202;Qarqet elektrike;IKS;2
+200719141201;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719141201;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719176578;PER-101;Matematika 1;PER;1
+200719176578;PER-106;Programimi në C++;PER;1
+200719176578;PER-104;Fizika 2;PER;1
+200719176578;PER-102;Matematika 2;PER;1
+200719176578;PER-103;Fizika 1;PER;1
+240719169241;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+240719169241;IKS-205;Teoria e sistemeve;IKS;2
+240719169241;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719169241;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719164383;PER-103;Fizika 1;PER;1
+230719164383;PER-105;Bazat e elektroteknikës;PER;1
+230719164383;PER-104;Fizika 2;PER;1
+240719163662;PER-106;Programimi në C++;PER;1
+240719163662;PER-101;Matematika 1;PER;1
+240719163662;PER-104;Fizika 2;PER;1
+240719163662;PER-105;Bazat e elektroteknikës;PER;1
+240719163662;PER-102;Matematika 2;PER;1
+240719163662;PER-103;Fizika 1;PER;1
+220719137207;EAR-303;Automatika;EAR;3
+220719137207;EAR-304;Mikrokontrollerët;EAR;3
+220719137207;EAR-301;Rrjetat kompjuterike;EAR;3
+220719137207;EAR-302;Programimi në ueb;EAR;3
+220719137207;EAR-305;Rrjetat telekomunikuese;EAR;3
+190719192506;TEL-304;Komunikimet pa tel;TEL;3
+190719192506;TEL-302;Sistemet e shpërndara;TEL;3
+190719192506;TEL-303;Robotika;TEL;3
+190719192506;TEL-301;Inteligjenca artificiale;TEL;3
+200719108149;PER-105;Bazat e elektroteknikës;PER;1
+200719108149;PER-104;Fizika 2;PER;1
+200719108149;PER-102;Matematika 2;PER;1
+220719172633;IKS-303;Kompajlerët;IKS;3
+220719172633;IKS-301;Inxhinieria softuerike;IKS;3
+220719172633;IKS-305;Antenat dhe propagimi;IKS;3
+220719172633;IKS-302;Siguria e informacionit;IKS;3
+220719172633;IKS-304;Sistemet e kontrollit;IKS;3
+200719198872;PER-105;Bazat e elektroteknikës;PER;1
+200719198872;PER-102;Matematika 2;PER;1
+200719198872;PER-104;Fizika 2;PER;1
+200719198872;PER-101;Matematika 1;PER;1
+190719144799;PER-105;Bazat e elektroteknikës;PER;1
+190719144799;PER-103;Fizika 1;PER;1
+190719144799;PER-104;Fizika 2;PER;1
+190719144799;PER-102;Matematika 2;PER;1
+190719144799;PER-106;Programimi në C++;PER;1
+190719144799;PER-101;Matematika 1;PER;1
+190719129960;PER-102;Matematika 2;PER;1
+190719129960;PER-104;Fizika 2;PER;1
+190719129960;PER-105;Bazat e elektroteknikës;PER;1
+190719129960;PER-101;Matematika 1;PER;1
+190719129960;PER-103;Fizika 1;PER;1
+230719155119;IKS-304;Sistemet e kontrollit;IKS;3
+230719155119;IKS-303;Kompajlerët;IKS;3
+230719155119;IKS-305;Antenat dhe propagimi;IKS;3
+220719146058;PER-101;Matematika 1;PER;1
+220719146058;PER-106;Programimi në C++;PER;1
+220719146058;PER-103;Fizika 1;PER;1
+220719146058;PER-102;Matematika 2;PER;1
+220719146058;PER-105;Bazat e elektroteknikës;PER;1
+220719146058;PER-104;Fizika 2;PER;1
+220719125037;IKS-301;Inxhinieria softuerike;IKS;3
+220719125037;IKS-302;Siguria e informacionit;IKS;3
+220719125037;IKS-305;Antenat dhe propagimi;IKS;3
+220719125037;IKS-304;Sistemet e kontrollit;IKS;3
+220719125037;IKS-303;Kompajlerët;IKS;3
+240719187763;TEL-203;Matjet elektrike;TEL;2
+240719187763;TEL-205;Elektronika digjitale;TEL;2
+240719187763;TEL-201;Sinjalet dhe sistemet;TEL;2
+240719187763;TEL-204;Sistemet operative;TEL;2
+240719187763;PER-105;Bazat e elektroteknikës;PER;1
+190719103347;TEL-302;Sistemet e shpërndara;TEL;3
+190719103347;TEL-301;Inteligjenca artificiale;TEL;3
+190719103347;TEL-303;Robotika;TEL;3
+190719103347;TEL-305;Sistemet e energjisë;TEL;3
+190719103347;TEL-304;Komunikimet pa tel;TEL;3
+250719108714;PER-101;Matematika 1;PER;1
+250719108714;PER-103;Fizika 1;PER;1
+250719108714;PER-102;Matematika 2;PER;1
+190719149004;TEL-305;Sistemet e energjisë;TEL;3
+190719149004;TEL-304;Komunikimet pa tel;TEL;3
+190719149004;TEL-302;Sistemet e shpërndara;TEL;3
+250719172400;PER-105;Bazat e elektroteknikës;PER;1
+250719172400;PER-104;Fizika 2;PER;1
+250719172400;PER-106;Programimi në C++;PER;1
+250719172400;PER-102;Matematika 2;PER;1
+210719164951;IKS-205;Teoria e sistemeve;IKS;2
+210719164951;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719164951;IKS-203;Probabiliteti dhe statistika;IKS;2
+210719164951;IKS-202;Qarqet elektrike;IKS;2
+210719164951;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+220719152221;TEL-203;Matjet elektrike;TEL;2
+220719152221;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719152221;TEL-205;Elektronika digjitale;TEL;2
+220719152221;TEL-204;Sistemet operative;TEL;2
+220719152221;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719132956;IKS-205;Teoria e sistemeve;IKS;2
+200719132956;IKS-202;Qarqet elektrike;IKS;2
+200719132956;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719132956;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719132956;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719186191;PER-105;Bazat e elektroteknikës;PER;1
+200719186191;PER-106;Programimi në C++;PER;1
+200719186191;PER-104;Fizika 2;PER;1
+200719186191;PER-101;Matematika 1;PER;1
+230719182419;IKS-202;Qarqet elektrike;IKS;2
+230719182419;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719182419;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719129060;TEL-303;Robotika;TEL;3
+200719129060;TEL-301;Inteligjenca artificiale;TEL;3
+200719129060;TEL-302;Sistemet e shpërndara;TEL;3
+200719129060;TEL-304;Komunikimet pa tel;TEL;3
+200719129060;TEL-305;Sistemet e energjisë;TEL;3
+220719155274;PER-102;Matematika 2;PER;1
+220719155274;PER-106;Programimi në C++;PER;1
+220719155274;PER-105;Bazat e elektroteknikës;PER;1
+210719110764;EAR-202;Elektronika;EAR;2
+210719110764;EAR-204;Metodat numerike;EAR;2
+210719110764;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719145336;EAR-201;Bazat e të dhënave;EAR;2
+240719145336;EAR-204;Metodat numerike;EAR;2
+240719145336;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719145336;PER-102;Matematika 2;PER;1
+220719119295;EAR-202;Elektronika;EAR;2
+220719119295;EAR-204;Metodat numerike;EAR;2
+220719119295;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719119295;PER-104;Fizika 2;PER;1
+190719123259;IKS-305;Antenat dhe propagimi;IKS;3
+190719123259;IKS-302;Siguria e informacionit;IKS;3
+190719123259;IKS-303;Kompajlerët;IKS;3
+190719123259;IKS-304;Sistemet e kontrollit;IKS;3
+250719172600;IKS-302;Siguria e informacionit;IKS;3
+250719172600;IKS-304;Sistemet e kontrollit;IKS;3
+250719172600;IKS-303;Kompajlerët;IKS;3
+190719193325;EAR-305;Rrjetat telekomunikuese;EAR;3
+190719193325;EAR-304;Mikrokontrollerët;EAR;3
+190719193325;EAR-303;Automatika;EAR;3
+190719193325;EAR-302;Programimi në ueb;EAR;3
+190719193325;EAR-301;Rrjetat kompjuterike;EAR;3
+240719141777;TEL-304;Komunikimet pa tel;TEL;3
+240719141777;TEL-305;Sistemet e energjisë;TEL;3
+240719141777;TEL-303;Robotika;TEL;3
+240719141777;TEL-301;Inteligjenca artificiale;TEL;3
+240719141777;TEL-302;Sistemet e shpërndara;TEL;3
+220719186961;TEL-203;Matjet elektrike;TEL;2
+220719186961;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719186961;TEL-204;Sistemet operative;TEL;2
+220719186961;TEL-205;Elektronika digjitale;TEL;2
+230719191858;EAR-201;Bazat e të dhënave;EAR;2
+230719191858;EAR-205;Makinat elektrike 1;EAR;2
+230719191858;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719191858;EAR-204;Metodat numerike;EAR;2
+200719159025;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+200719159025;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719159025;IKS-202;Qarqet elektrike;IKS;2
+200719159025;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719159025;IKS-205;Teoria e sistemeve;IKS;2
+200719104004;TEL-205;Elektronika digjitale;TEL;2
+200719104004;TEL-204;Sistemet operative;TEL;2
+200719104004;TEL-202;Programimi i orientuar në objekte;TEL;2
+200719104004;PER-106;Programimi në C++;PER;1
+230719120956;PER-103;Fizika 1;PER;1
+230719120956;PER-106;Programimi në C++;PER;1
+230719120956;PER-105;Bazat e elektroteknikës;PER;1
+230719120956;PER-104;Fizika 2;PER;1
+230719120956;PER-102;Matematika 2;PER;1
+190719160472;EAR-202;Elektronika;EAR;2
+190719160472;EAR-203;Arkitektura e kompjuterëve;EAR;2
+190719160472;EAR-201;Bazat e të dhënave;EAR;2
+190719160472;EAR-204;Metodat numerike;EAR;2
+190719160472;EAR-205;Makinat elektrike 1;EAR;2
+220719112478;PER-105;Bazat e elektroteknikës;PER;1
+220719112478;PER-106;Programimi në C++;PER;1
+220719112478;PER-103;Fizika 1;PER;1
+220719112478;PER-104;Fizika 2;PER;1
+220719112478;PER-101;Matematika 1;PER;1
+190719179526;IKS-304;Sistemet e kontrollit;IKS;3
+190719179526;IKS-302;Siguria e informacionit;IKS;3
+190719179526;IKS-301;Inxhinieria softuerike;IKS;3
+190719179526;IKS-303;Kompajlerët;IKS;3
+190719173394;PER-103;Fizika 1;PER;1
+190719173394;PER-101;Matematika 1;PER;1
+190719173394;PER-106;Programimi në C++;PER;1
+190719173394;PER-102;Matematika 2;PER;1
+190719173394;PER-104;Fizika 2;PER;1
+190719173394;PER-105;Bazat e elektroteknikës;PER;1
+210719128384;EAR-302;Programimi në ueb;EAR;3
+210719128384;EAR-304;Mikrokontrollerët;EAR;3
+210719128384;EAR-305;Rrjetat telekomunikuese;EAR;3
+210719128384;EAR-303;Automatika;EAR;3
+230719117367;EAR-301;Rrjetat kompjuterike;EAR;3
+230719117367;EAR-304;Mikrokontrollerët;EAR;3
+230719117367;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719148410;EAR-304;Mikrokontrollerët;EAR;3
+240719148410;EAR-303;Automatika;EAR;3
+240719148410;EAR-301;Rrjetat kompjuterike;EAR;3
+240719148410;EAR-305;Rrjetat telekomunikuese;EAR;3
+240719148410;EAR-302;Programimi në ueb;EAR;3
+230719195614;PER-102;Matematika 2;PER;1
+230719195614;PER-101;Matematika 1;PER;1
+230719195614;PER-105;Bazat e elektroteknikës;PER;1
+230719195614;PER-104;Fizika 2;PER;1
+220719176369;PER-106;Programimi në C++;PER;1
+220719176369;PER-104;Fizika 2;PER;1
+220719176369;PER-102;Matematika 2;PER;1
+220719148511;EAR-304;Mikrokontrollerët;EAR;3
+220719148511;EAR-302;Programimi në ueb;EAR;3
+220719148511;EAR-301;Rrjetat kompjuterike;EAR;3
+220719148511;EAR-303;Automatika;EAR;3
+200719112929;EAR-203;Arkitektura e kompjuterëve;EAR;2
+200719112929;EAR-202;Elektronika;EAR;2
+200719112929;EAR-201;Bazat e të dhënave;EAR;2
+240719138834;PER-102;Matematika 2;PER;1
+240719138834;PER-104;Fizika 2;PER;1
+240719138834;PER-101;Matematika 1;PER;1
+240719138834;PER-106;Programimi në C++;PER;1
+190719119364;EAR-304;Mikrokontrollerët;EAR;3
+190719119364;EAR-301;Rrjetat kompjuterike;EAR;3
+190719119364;EAR-302;Programimi në ueb;EAR;3
+190719119364;EAR-303;Automatika;EAR;3
+220719183752;IKS-303;Kompajlerët;IKS;3
+220719183752;IKS-304;Sistemet e kontrollit;IKS;3
+220719183752;IKS-305;Antenat dhe propagimi;IKS;3
+220719183752;IKS-302;Siguria e informacionit;IKS;3
+220719183752;IKS-301;Inxhinieria softuerike;IKS;3
+200719133181;PER-101;Matematika 1;PER;1
+200719133181;PER-104;Fizika 2;PER;1
+200719133181;PER-105;Bazat e elektroteknikës;PER;1
+200719133181;PER-106;Programimi në C++;PER;1
+190719118900;PER-102;Matematika 2;PER;1
+190719118900;PER-106;Programimi në C++;PER;1
+190719118900;PER-104;Fizika 2;PER;1
+190719118900;PER-103;Fizika 1;PER;1
+240719149598;IKS-205;Teoria e sistemeve;IKS;2
+240719149598;IKS-202;Qarqet elektrike;IKS;2
+240719149598;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719149598;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719149598;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719156771;PER-105;Bazat e elektroteknikës;PER;1
+210719156771;PER-101;Matematika 1;PER;1
+210719156771;PER-104;Fizika 2;PER;1
+210719156771;PER-106;Programimi në C++;PER;1
+220719186628;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719186628;EAR-303;Automatika;EAR;3
+220719186628;EAR-304;Mikrokontrollerët;EAR;3
+250719109661;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719109661;IKS-202;Qarqet elektrike;IKS;2
+250719109661;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719109661;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+250719109661;IKS-205;Teoria e sistemeve;IKS;2
+200719127669;PER-102;Matematika 2;PER;1
+200719127669;PER-103;Fizika 1;PER;1
+200719127669;PER-105;Bazat e elektroteknikës;PER;1
+200719127669;PER-101;Matematika 1;PER;1
+200719127669;PER-104;Fizika 2;PER;1
+230719144996;TEL-205;Elektronika digjitale;TEL;2
+230719144996;TEL-203;Matjet elektrike;TEL;2
+230719144996;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719144996;TEL-204;Sistemet operative;TEL;2
+240719198536;PER-103;Fizika 1;PER;1
+240719198536;PER-106;Programimi në C++;PER;1
+240719198536;PER-105;Bazat e elektroteknikës;PER;1
+190719136621;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719136621;TEL-201;Sinjalet dhe sistemet;TEL;2
+190719136621;TEL-203;Matjet elektrike;TEL;2
+190719136621;TEL-205;Elektronika digjitale;TEL;2
+190719136621;PER-105;Bazat e elektroteknikës;PER;1
+200719179853;PER-101;Matematika 1;PER;1
+200719179853;PER-102;Matematika 2;PER;1
+200719179853;PER-103;Fizika 1;PER;1
+200719179853;PER-105;Bazat e elektroteknikës;PER;1
+200719179853;PER-106;Programimi në C++;PER;1
+210719129461;EAR-301;Rrjetat kompjuterike;EAR;3
+210719129461;EAR-303;Automatika;EAR;3
+210719129461;EAR-302;Programimi në ueb;EAR;3
+210719129461;EAR-304;Mikrokontrollerët;EAR;3
+210719129461;EAR-305;Rrjetat telekomunikuese;EAR;3
+220719134058;EAR-202;Elektronika;EAR;2
+220719134058;EAR-204;Metodat numerike;EAR;2
+220719134058;EAR-205;Makinat elektrike 1;EAR;2
+220719134058;EAR-201;Bazat e të dhënave;EAR;2
+220719134058;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719146556;PER-103;Fizika 1;PER;1
+240719146556;PER-104;Fizika 2;PER;1
+240719146556;PER-102;Matematika 2;PER;1
+240719146556;PER-105;Bazat e elektroteknikës;PER;1
+240719146556;PER-106;Programimi në C++;PER;1
+240719146556;PER-101;Matematika 1;PER;1
+210719126612;TEL-205;Elektronika digjitale;TEL;2
+210719126612;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719126612;TEL-203;Matjet elektrike;TEL;2
+210719126612;TEL-202;Programimi i orientuar në objekte;TEL;2
+240719164485;IKS-304;Sistemet e kontrollit;IKS;3
+240719164485;IKS-303;Kompajlerët;IKS;3
+240719164485;IKS-302;Siguria e informacionit;IKS;3
+240719164485;IKS-305;Antenat dhe propagimi;IKS;3
+240719114899;PER-102;Matematika 2;PER;1
+240719114899;PER-106;Programimi në C++;PER;1
+240719114899;PER-101;Matematika 1;PER;1
+240719114899;PER-104;Fizika 2;PER;1
+230719168344;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719168344;IKS-202;Qarqet elektrike;IKS;2
+230719168344;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719168344;IKS-205;Teoria e sistemeve;IKS;2
+220719186924;PER-103;Fizika 1;PER;1
+220719186924;PER-105;Bazat e elektroteknikës;PER;1
+220719186924;PER-104;Fizika 2;PER;1
+230719171893;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+230719171893;IKS-205;Teoria e sistemeve;IKS;2
+230719171893;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+230719171893;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719117994;EAR-304;Mikrokontrollerët;EAR;3
+240719117994;EAR-301;Rrjetat kompjuterike;EAR;3
+240719117994;EAR-302;Programimi në ueb;EAR;3
+240719117994;EAR-305;Rrjetat telekomunikuese;EAR;3
+190719106126;TEL-202;Programimi i orientuar në objekte;TEL;2
+190719106126;TEL-204;Sistemet operative;TEL;2
+190719106126;TEL-203;Matjet elektrike;TEL;2
+190719106126;TEL-201;Sinjalet dhe sistemet;TEL;2
+190719106126;TEL-205;Elektronika digjitale;TEL;2
+200719174298;IKS-202;Qarqet elektrike;IKS;2
+200719174298;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+200719174298;IKS-203;Probabiliteti dhe statistika;IKS;2
+220719134147;TEL-203;Matjet elektrike;TEL;2
+220719134147;TEL-205;Elektronika digjitale;TEL;2
+220719134147;TEL-201;Sinjalet dhe sistemet;TEL;2
+220719134147;TEL-202;Programimi i orientuar në objekte;TEL;2
+220719134147;TEL-204;Sistemet operative;TEL;2
+210719127823;PER-106;Programimi në C++;PER;1
+210719127823;PER-105;Bazat e elektroteknikës;PER;1
+210719127823;PER-102;Matematika 2;PER;1
+210719127823;PER-101;Matematika 1;PER;1
+240719109675;IKS-203;Probabiliteti dhe statistika;IKS;2
+240719109675;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+240719109675;IKS-202;Qarqet elektrike;IKS;2
+240719109675;PER-102;Matematika 2;PER;1
+200719106194;TEL-303;Robotika;TEL;3
+200719106194;TEL-304;Komunikimet pa tel;TEL;3
+200719106194;TEL-301;Inteligjenca artificiale;TEL;3
+200719106194;TEL-305;Sistemet e energjisë;TEL;3
+250719175711;PER-104;Fizika 2;PER;1
+250719175711;PER-105;Bazat e elektroteknikës;PER;1
+250719175711;PER-101;Matematika 1;PER;1
+250719173077;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719173077;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719173077;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+250719173077;IKS-202;Qarqet elektrike;IKS;2
+250719173077;IKS-205;Teoria e sistemeve;IKS;2
+250719173077;PER-101;Matematika 1;PER;1
+230719134579;PER-105;Bazat e elektroteknikës;PER;1
+230719134579;PER-102;Matematika 2;PER;1
+230719134579;PER-101;Matematika 1;PER;1
+230719134579;PER-104;Fizika 2;PER;1
+230719134579;PER-106;Programimi në C++;PER;1
+250719194500;TEL-202;Programimi i orientuar në objekte;TEL;2
+250719194500;TEL-201;Sinjalet dhe sistemet;TEL;2
+250719194500;TEL-205;Elektronika digjitale;TEL;2
+250719194500;TEL-203;Matjet elektrike;TEL;2
+230719116555;EAR-301;Rrjetat kompjuterike;EAR;3
+230719116555;EAR-305;Rrjetat telekomunikuese;EAR;3
+230719116555;EAR-302;Programimi në ueb;EAR;3
+220719171072;EAR-204;Metodat numerike;EAR;2
+220719171072;EAR-203;Arkitektura e kompjuterëve;EAR;2
+220719171072;EAR-202;Elektronika;EAR;2
+250719107833;PER-101;Matematika 1;PER;1
+250719107833;PER-104;Fizika 2;PER;1
+250719107833;PER-103;Fizika 1;PER;1
+250719107833;PER-102;Matematika 2;PER;1
+250719107833;PER-106;Programimi në C++;PER;1
+230719171449;PER-103;Fizika 1;PER;1
+230719171449;PER-104;Fizika 2;PER;1
+230719171449;PER-106;Programimi në C++;PER;1
+250719109832;EAR-203;Arkitektura e kompjuterëve;EAR;2
+250719109832;EAR-205;Makinat elektrike 1;EAR;2
+250719109832;EAR-202;Elektronika;EAR;2
+250719109832;EAR-204;Metodat numerike;EAR;2
+250719109832;EAR-201;Bazat e të dhënave;EAR;2
+240719188348;EAR-205;Makinat elektrike 1;EAR;2
+240719188348;EAR-202;Elektronika;EAR;2
+240719188348;EAR-204;Metodat numerike;EAR;2
+240719188348;EAR-203;Arkitektura e kompjuterëve;EAR;2
+240719188348;EAR-201;Bazat e të dhënave;EAR;2
+230719111257;EAR-203;Arkitektura e kompjuterëve;EAR;2
+230719111257;EAR-204;Metodat numerike;EAR;2
+230719111257;EAR-201;Bazat e të dhënave;EAR;2
+230719111257;EAR-202;Elektronika;EAR;2
+230719111257;EAR-205;Makinat elektrike 1;EAR;2
+190719136259;TEL-304;Komunikimet pa tel;TEL;3
+190719136259;TEL-303;Robotika;TEL;3
+190719136259;TEL-302;Sistemet e shpërndara;TEL;3
+190719136259;TEL-301;Inteligjenca artificiale;TEL;3
+190719136259;TEL-305;Sistemet e energjisë;TEL;3
+210719119855;PER-103;Fizika 1;PER;1
+210719119855;PER-106;Programimi në C++;PER;1
+210719119855;PER-105;Bazat e elektroteknikës;PER;1
+210719119855;PER-104;Fizika 2;PER;1
+210719119060;PER-105;Bazat e elektroteknikës;PER;1
+210719119060;PER-104;Fizika 2;PER;1
+210719119060;PER-102;Matematika 2;PER;1
+210719119060;PER-106;Programimi në C++;PER;1
+210719119060;PER-103;Fizika 1;PER;1
+230719166294;TEL-205;Elektronika digjitale;TEL;2
+230719166294;TEL-201;Sinjalet dhe sistemet;TEL;2
+230719166294;TEL-204;Sistemet operative;TEL;2
+230719166294;TEL-203;Matjet elektrike;TEL;2
+230719166294;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719105973;EAR-301;Rrjetat kompjuterike;EAR;3
+210719105973;EAR-304;Mikrokontrollerët;EAR;3
+210719105973;EAR-303;Automatika;EAR;3
+190719111661;EAR-303;Automatika;EAR;3
+190719111661;EAR-302;Programimi në ueb;EAR;3
+190719111661;EAR-301;Rrjetat kompjuterike;EAR;3
+230719125293;IKS-305;Antenat dhe propagimi;IKS;3
+230719125293;IKS-302;Siguria e informacionit;IKS;3
+230719125293;IKS-304;Sistemet e kontrollit;IKS;3
+230719125293;IKS-301;Inxhinieria softuerike;IKS;3
+230719125293;IKS-303;Kompajlerët;IKS;3
+250719147354;IKS-302;Siguria e informacionit;IKS;3
+250719147354;IKS-305;Antenat dhe propagimi;IKS;3
+250719147354;IKS-303;Kompajlerët;IKS;3
+210719158327;TEL-204;Sistemet operative;TEL;2
+210719158327;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719158327;TEL-205;Elektronika digjitale;TEL;2
+210719158327;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719158327;TEL-203;Matjet elektrike;TEL;2
+190719119828;EAR-302;Programimi në ueb;EAR;3
+190719119828;EAR-303;Automatika;EAR;3
+190719119828;EAR-304;Mikrokontrollerët;EAR;3
+190719119828;EAR-301;Rrjetat kompjuterike;EAR;3
+190719119828;EAR-305;Rrjetat telekomunikuese;EAR;3
+250719190474;IKS-301;Inxhinieria softuerike;IKS;3
+250719190474;IKS-305;Antenat dhe propagimi;IKS;3
+250719190474;IKS-302;Siguria e informacionit;IKS;3
+250719157405;IKS-202;Qarqet elektrike;IKS;2
+250719157405;IKS-203;Probabiliteti dhe statistika;IKS;2
+250719157405;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+250719157405;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+250719157405;IKS-205;Teoria e sistemeve;IKS;2
+200719195590;IKS-303;Kompajlerët;IKS;3
+200719195590;IKS-305;Antenat dhe propagimi;IKS;3
+200719195590;IKS-304;Sistemet e kontrollit;IKS;3
+200719195590;IKS-301;Inxhinieria softuerike;IKS;3
+200719195590;IKS-302;Siguria e informacionit;IKS;3
+200719195590;PER-101;Matematika 1;PER;1
+210719154760;TEL-201;Sinjalet dhe sistemet;TEL;2
+210719154760;TEL-202;Programimi i orientuar në objekte;TEL;2
+210719154760;TEL-203;Matjet elektrike;TEL;2
+210719154760;TEL-204;Sistemet operative;TEL;2
+210719154760;TEL-205;Elektronika digjitale;TEL;2
+210719120960;IKS-205;Teoria e sistemeve;IKS;2
+210719120960;IKS-202;Qarqet elektrike;IKS;2
+210719120960;IKS-204;Teoria e fushave elektromagnetike;IKS;2
+210719120960;IKS-201;Algoritmet dhe strukturat e të dhënave;IKS;2
+210719120960;IKS-203;Probabiliteti dhe statistika;IKS;2
+200719146674;TEL-204;Sistemet operative;TEL;2
+200719146674;TEL-205;Elektronika digjitale;TEL;2
+200719146674;TEL-203;Matjet elektrike;TEL;2
+200719146674;TEL-201;Sinjalet dhe sistemet;TEL;2
+200719146674;TEL-202;Programimi i orientuar në objekte;TEL;2

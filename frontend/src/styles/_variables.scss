@@ -1,0 +1,51 @@
+$ets-maroon:       #8f1219;
+$ets-maroon-dark:  #6d0d13;
+$ets-maroon-soft:  #fbe9ea;
+$ets-navy:         #141b2d;
+$ets-navy-2:       #1d2640;
+$ets-app-bg:       #f1f2f6;
+$ets-input-bg:     #eef2f8;
+
+$primary:   $ets-maroon;
+$secondary: #5f6b7a;
+$success:   #23905c;
+$info:      #2e6fd8;
+$warning:   #d99a1e;
+$danger:    #c0392b;
+$dark:      $ets-navy;
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family:   "Source Serif 4", Georgia, "Times New Roman", serif;
+$headings-font-weight:   600;
+$font-size-base:         0.9375rem;
+
+$body-color:          #222833;
+$border-color:        #e5e8ee;
+$border-radius:       .5rem;
+$border-radius-lg:    .875rem;
+$border-radius-xl:    1.25rem;
+$card-border-color:   transparent;
+$card-border-radius:  .875rem;
+$card-box-shadow:     0 1px 2px rgba(20, 27, 45, .04), 0 4px 18px rgba(20, 27, 45, .05);
+$card-cap-bg:         transparent;
+
+$input-bg:              $ets-input-bg;
+$input-border-color:    $ets-input-bg;
+$input-padding-y:       .7rem;
+$input-padding-x:       1rem;
+$input-focus-border-color: rgba($ets-maroon, .45);
+$input-focus-box-shadow:   0 0 0 .2rem rgba($ets-maroon, .12);
+$form-label-font-weight:   500;
+
+$btn-padding-y:      .6rem;
+$btn-padding-x:      1.15rem;
+$btn-font-weight:    600;
+$btn-border-radius:  .55rem;
+
+$nav-link-color:        #4b5563;
+$nav-link-hover-color:  $ets-maroon;
+$link-color:            $ets-maroon;
+$link-decoration:       none;
+$link-hover-decoration: underline;
+
+$enable-shadows: false;

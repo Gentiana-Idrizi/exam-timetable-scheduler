@@ -1,0 +1,11 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'db' => [
+        'dsn'      => 'pgsql:host=localhost;port=5432;dbname=exam_timetable',
+        'username' => 'postgres',
+        'password' => 'YOUR_PASSWORD',
+    ],
+];
